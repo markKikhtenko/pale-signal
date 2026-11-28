@@ -5,7 +5,7 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "[OpenRay] 🇮🇱IL-17"
+    name: "US 🇺🇸 | @Raydikalx | 0D0D46"
     type: "vless"
     server: "185.95.231.156"
     port: 443
@@ -16,12 +16,28 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "www.apple.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
       short-id: "a3a578ab"
   -
-    name: "🇩🇪 Germany — #28"
+    name: "🇨🇼 Curaçao | TG: @HardVpn_robot t.me/rjsxrd 2"
+    type: "vless"
+    server: "88.216.66.7"
+    port: 8443
+    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
+    network: "ws"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "speed.dulacloud.store"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/dula?Telegram-WangCai2"
+      headers:
+        Host: "speed.dulacloud.store"
+  -
+    name: "🇩🇪 Germany — #27"
     type: "vless"
     server: "151.236.114.141"
     port: 6443
@@ -37,101 +53,47 @@ proxies:
       short-id: "f3e8b2b1"
       spider-x: "/"
   -
-    name: "🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #73 t.me/rjsxrd"
+    name: "🇪🇸 Spain — #32"
     type: "vless"
-    server: "201.51.11.65"
+    server: "46.28.71.247"
     port: 443
-    uuid: "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200"
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "absolute-disaster.org"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8"
-  -
-    name: "🇹🇷 Türkiye (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
-    type: "vless"
-    server: "153.56.231.73"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "717252g.nl8.h1clayd.click"
+    servername: "www.cloudflare.com"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
-      short-id: "d3bd772514c87d28"
-    grpc-opts:
-      grpc-service-name: "204adda7e3da"
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
   -
-    name: "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
+    name: "🇮🇹 Italy — #49"
     type: "vless"
-    server: "717252g.nl8.h1clayd.click"
+    server: "82.118.16.187"
     port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
+    uuid: "dc2259c4-388e-4285-ba18-df619b6672b6"
+    network: "tcp"
     udp: true
     encryption: "none"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "717252g.nl8.h1clayd.click"
-    client-fingerprint: "chrome"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
-      short-id: "d3bd772514c87d28"
-    grpc-opts:
-      grpc-service-name: "204adda7e3da"
-  -
-    name: "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 2"
-    type: "vless"
-    server: "717252g.nl8.h1clayd.click"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "717252g.nl8.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
-      short-id: "d3bd772514c87d28"
-      spider-x: "/"
-    grpc-opts:
-      grpc-service-name: "204adda7e3da"
-  -
-    name: "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 3"
-    type: "vless"
-    server: "717252g.nl8.h1clayd.click"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "717252g.nl8.h1clayd.click"
-    client-fingerprint: "ios"
-    reality-opts:
-      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
-      short-id: "d3bd772514c87d28"
-    grpc-opts:
-      grpc-service-name: "204adda7e3da"
+      public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
+      short-id: "cd6065902eea7a02"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "[OpenRay] 🇮🇱IL-17"
-      - "🇩🇪 Germany — #28"
-      - "🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #73 t.me/rjsxrd"
-      - "🇹🇷 Türkiye (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 2"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 3"
+      - "US 🇺🇸 | @Raydikalx | 0D0D46"
+      - "🇨🇼 Curaçao | TG: @HardVpn_robot t.me/rjsxrd 2"
+      - "🇩🇪 Germany — #27"
+      - "🇪🇸 Spain — #32"
+      - "🇮🇹 Italy — #49"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -140,13 +102,11 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "[OpenRay] 🇮🇱IL-17"
-      - "🇩🇪 Germany — #28"
-      - "🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #73 t.me/rjsxrd"
-      - "🇹🇷 Türkiye (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 2"
-      - "🇫🇷 France (сервер) | 🇳🇱 The Netherlands (выход 9.247.54.225) | @RaViraNet t.me/rjsxrd 3"
+      - "US 🇺🇸 | @Raydikalx | 0D0D46"
+      - "🇨🇼 Curaçao | TG: @HardVpn_robot t.me/rjsxrd 2"
+      - "🇩🇪 Germany — #27"
+      - "🇪🇸 Spain — #32"
+      - "🇮🇹 Italy — #49"
   -
     name: "PROXY"
     type: "select"
