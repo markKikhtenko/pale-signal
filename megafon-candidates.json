@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29 02:28:27 МСК",
+  "updated": "2026-11-29 18:10:51 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-11-29 02:28:27 МСК",
+      "checked_at": "2026-11-29 18:10:51 МСК",
       "github_https": "PASS",
-      "latency_ms": 256,
+      "latency_ms": 290,
       "proxy": {
-        "name": "US 🇺🇸 | @Raydikalx | 0D0D46",
+        "name": "[OpenRay] 🇮🇱IL-15",
         "type": "vless",
         "server": "185.95.231.156",
         "port": 443,
@@ -20,7 +20,7 @@
         "flow": "xtls-rprx-vision",
         "tls": true,
         "servername": "www.apple.com",
-        "client-fingerprint": "chrome",
+        "client-fingerprint": "firefox",
         "reality-opts": {
           "public-key": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
           "short-id": "a3a578ab"
@@ -30,11 +30,11 @@
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-11-29 02:28:27 МСК",
+      "checked_at": "2026-11-29 18:10:51 МСК",
       "github_https": "PASS",
-      "latency_ms": 616,
+      "latency_ms": 1396,
       "proxy": {
-        "name": "🇨🇼 Curaçao | TG: @HardVpn_robot t.me/rjsxrd 2",
+        "name": "🌀 CYBERPORTAL | White Keys #1241 t.me/rjsxrd",
         "type": "vless",
         "server": "88.216.66.7",
         "port": 8443,
@@ -54,63 +54,37 @@
       }
     },
     {
-      "source_id": "COLORAMA_WHITELIST_VLESS",
-      "source": "coloramamoe whitelist-vless.txt",
-      "checked_at": "2026-11-29 02:28:27 МСК",
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-11-29 18:10:51 МСК",
       "github_https": "PASS",
-      "latency_ms": 826,
+      "latency_ms": 1975,
       "proxy": {
-        "name": "🇩🇪 Germany — #27",
+        "name": "[OpenRay] 🇩🇪DE-9",
         "type": "vless",
-        "server": "151.236.114.141",
-        "port": 6443,
-        "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "tls": true,
-        "servername": "max.ru",
-        "client-fingerprint": "qq",
-        "reality-opts": {
-          "public-key": "pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8",
-          "short-id": "f3e8b2b1",
-          "spider-x": "/"
-        }
-      }
-    },
-    {
-      "source_id": "RAVIRANET_PREMIUM",
-      "source": "RaViraNet premium.txt",
-      "checked_at": "2026-11-29 02:28:27 МСК",
-      "github_https": "PASS",
-      "latency_ms": 728,
-      "proxy": {
-        "name": "🇪🇸 Spain — #32",
-        "type": "vless",
-        "server": "46.28.71.247",
+        "server": "91.238.123.9",
         "port": 443,
-        "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+        "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
         "network": "tcp",
         "udp": true,
         "encryption": "none",
-        "flow": "xtls-rprx-vision",
         "tls": true,
-        "servername": "www.cloudflare.com",
+        "servername": "04535dt.us8.h1clayd.click",
         "client-fingerprint": "firefox",
         "reality-opts": {
-          "public-key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-          "short-id": "0dfc23fe80778c00"
+          "public-key": "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY",
+          "short-id": "ba2a3dce62b99092"
         }
       }
     },
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-11-29 02:28:27 МСК",
+      "checked_at": "2026-11-29 18:10:51 МСК",
       "github_https": "PASS",
-      "latency_ms": 698,
+      "latency_ms": 734,
       "proxy": {
-        "name": "🇮🇹 Italy — #49",
+        "name": "🇮🇹 Italy — #44",
         "type": "vless",
         "server": "82.118.16.187",
         "port": 443,
@@ -125,6 +99,56 @@
         "reality-opts": {
           "public-key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
           "short-id": "cd6065902eea7a02"
+        }
+      }
+    },
+    {
+      "source_id": "RAVIRANET_PREMIUM",
+      "source": "RaViraNet premium.txt",
+      "checked_at": "2026-11-29 18:10:51 МСК",
+      "github_https": "PASS",
+      "latency_ms": 4688,
+      "proxy": {
+        "name": "🇵🇱 Poland — #73",
+        "type": "vless",
+        "server": "82.118.22.161",
+        "port": 443,
+        "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "www.cloudflare.com",
+        "client-fingerprint": "safari",
+        "reality-opts": {
+          "public-key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short-id": "fa3ea655619a3e78"
+        }
+      }
+    },
+    {
+      "source_id": "RAVIRANET_PREMIUM",
+      "source": "RaViraNet premium.txt",
+      "checked_at": "2026-11-29 18:10:51 МСК",
+      "github_https": "PASS",
+      "latency_ms": 3675,
+      "proxy": {
+        "name": "🇵🇱 Poland — #74",
+        "type": "vless",
+        "server": "82.118.22.161",
+        "port": 443,
+        "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "www.cloudflare.com",
+        "client-fingerprint": "chrome",
+        "reality-opts": {
+          "public-key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short-id": "fa3ea655619a3e78"
         }
       }
     }
