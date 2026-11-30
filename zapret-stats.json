@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 02:47:18 МСК",
+  "updated_at": "2026-11-30 21:17:59 МСК",
   "sources": {
     "HIZTIN_VLESS_PO_GRIBI": {
       "name": "hiztin/VLESS-PO-GRIBI pages 1-25",
@@ -7,17 +7,19 @@
         {
           "page": 1,
           "protocols": {
-            "ss": 28,
-            "vless": 171,
-            "vmess": 1
+            "vless": 170,
+            "ss": 27,
+            "vmess": 3
           },
           "valid": {
-            "ss": 28,
-            "vless": 171,
+            "vless": 170,
+            "ss": 27,
+            "vmess": 2
+          },
+          "invalid": {
             "vmess": 1
           },
-          "invalid": {},
-          "valid_vless": 171,
+          "valid_vless": 170,
           "invalid_vless": 0
         },
         {
@@ -70,50 +72,51 @@
         {
           "page": 5,
           "protocols": {
-            "vless": 154,
-            "ss": 40,
-            "vmess": 6
+            "vless": 152,
+            "ss": 44,
+            "vmess": 4
           },
           "valid": {
-            "vless": 147,
-            "ss": 40,
-            "vmess": 6
+            "vless": 149,
+            "ss": 44,
+            "vmess": 3
           },
           "invalid": {
-            "vless": 7
+            "vless": 3,
+            "vmess": 1
           },
-          "valid_vless": 147,
-          "invalid_vless": 7
+          "valid_vless": 149,
+          "invalid_vless": 3
         },
         {
           "page": 6,
           "protocols": {
-            "vless": 35,
-            "ss": 62,
+            "vless": 37,
+            "ss": 66,
             "vmess": 3
           },
           "valid": {
-            "vless": 35,
-            "ss": 62,
+            "vless": 37,
+            "ss": 66,
             "vmess": 3
           },
           "invalid": {},
-          "valid_vless": 35,
+          "valid_vless": 37,
           "invalid_vless": 0
         },
         {
           "page": 7,
           "protocols": {
-            "vless": 106
+            "vless": 114
           },
           "valid": {
-            "vless": 102
+            "vless": 111
           },
           "invalid": {
-            "vless": 4
+            "vless": 3
           },
-          "valid_vless": 102,
-          "invalid_vless": 4
+          "valid_vless": 111,
+          "invalid_vless": 3
         },
         {
           "page": 8,
@@ -248,18 +251,18 @@
         {
           "page": 17,
           "protocols": {
-            "vless": 162,
-            "ss": 38
+            "vless": 159,
+            "ss": 41
           },
           "valid": {
-            "vless": 157,
-            "ss": 37
+            "vless": 154,
+            "ss": 40
           },
           "invalid": {
             "vless": 5,
             "ss": 1
           },
-          "valid_vless": 157,
+          "valid_vless": 154,
           "invalid_vless": 5
         },
         {
@@ -321,16 +324,18 @@
         {
           "page": 22,
           "protocols": {
-            "vless": 66,
-            "vmess": 134
+            "vmess": 116,
+            "vless": 84
           },
           "valid": {
-            "vless": 66,
-            "vmess": 134
+            "vmess": 116,
+            "vless": 83
           },
-          "invalid": {},
-          "valid_vless": 66,
-          "invalid_vless": 0
+          "invalid": {
+            "vless": 1
+          },
+          "valid_vless": 83,
+          "invalid_vless": 1
         },
         {
           "page": 23,
@@ -347,19 +352,15 @@
         {
           "page": 24,
           "protocols": {
-            "vless": 115,
-            "ss": 11,
-            "vmess": 12
+            "vless": 137,
+            "ss": 7
           },
           "valid": {
-            "vless": 115,
-            "ss": 11,
-            "vmess": 10
+            "vless": 137,
+            "ss": 7
           },
-          "invalid": {
-            "vmess": 2
-          },
-          "valid_vless": 115,
+          "invalid": {},
+          "valid_vless": 137,
           "invalid_vless": 0
         },
         {
@@ -379,45 +380,45 @@
       ],
       "page_count": 25,
       "protocols": {
-        "ss": 1593,
-        "vless": 2457,
-        "vmess": 211
+        "vless": 2501,
+        "ss": 1599,
+        "vmess": 181
       },
       "valid": {
-        "ss": 1454,
-        "vless": 2283,
-        "vmess": 209
+        "vless": 2331,
+        "ss": 1460,
+        "vmess": 179
       },
       "invalid": {
-        "vless": 174,
-        "ss": 139,
-        "vmess": 2
+        "vmess": 2,
+        "vless": 170,
+        "ss": 139
       },
-      "valid_vless": 2283,
-      "invalid_vless": 174
+      "valid_vless": 2331,
+      "invalid_vless": 170
     }
   },
   "pages": 25,
   "valid": {
-    "vless": 2283,
-    "vmess": 209,
-    "ss": 1454
+    "vless": 2331,
+    "vmess": 179,
+    "ss": 1460
   },
   "invalid": {
-    "vless": 174,
+    "vless": 170,
     "vmess": 2,
     "ss": 139
   },
-  "valid_vless": 2283,
-  "invalid_vless": 174,
-  "duplicates": 1164,
-  "blocked": 38,
-  "published": 2744,
+  "valid_vless": 2331,
+  "invalid_vless": 170,
+  "duplicates": 1183,
+  "blocked": 31,
+  "published": 2756,
   "published_protocols": {
-    "vless": 1827,
-    "vmess": 130,
+    "vless": 1855,
+    "vmess": 114,
     "ss": 787
   },
-  "previously_published": 2761,
+  "previously_published": 2744,
   "minimum_retained_ratio": 0.5
 }
