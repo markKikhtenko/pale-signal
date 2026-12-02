@@ -2,11 +2,11 @@
 
 [![Regenerate subscription](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml/badge.svg)](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml)
 [![Updated 09:00 and 21:00 MSK](https://img.shields.io/badge/update-09%3A00%20%2F%2021%3A00%20MSK-blue)](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml)
-[![Servers](https://img.shields.io/badge/servers-8468-brightgreen)](https://markkikhtenko.github.io/pale-signal/subscription.yaml)
+[![Servers](https://img.shields.io/badge/servers-9802-brightgreen)](https://markkikhtenko.github.io/pale-signal/subscription.yaml)
 
 Готовые автоматически обновляемые подписки для Mihomo, OpenClash и Happ/Happ Plus.
 
-**Последнее обновление:** `2026-11-30 21:17:59 МСК`
+**Последнее обновление:** `2026-12-02 04:09:22 МСК`
 
 ## Подписки
 
@@ -36,23 +36,23 @@
 
 | Показатель | Значение |
 |------------|----------|
-| Всего серверов | `8468` |
-| Россия | `1959` |
-| Global | `6539` |
-| Global 5K | `2252` |
-| LAN 5K | `4958` |
-| LAN Global | `4958` |
-| LAN Global Fast Check | `4958` |
-| LAN Experimental | `2170` |
-| BS Safe (MANUAL / AUTO) | `1636 / 50` |
-| Happ Mobile | `121` |
-| Zapret | `2756` |
+| Всего серверов | `9802` |
+| Россия | `2081` |
+| Global | `7764` |
+| Global 5K | `3141` |
+| LAN 5K | `5000` |
+| LAN Global | `5319` |
+| LAN Global Fast Check | `5319` |
+| LAN Experimental | `2229` |
+| BS Safe (MANUAL / AUTO) | `1793 / 50` |
+| Happ Mobile | `126` |
+| Zapret | `2825` |
 
 <!-- LAN-EXPERIMENTAL:START -->
 ## Тестовые подписки
 
 - [subscription-global-non-stable.yaml](https://markkikhtenko.github.io/pale-signal/subscription-global-non-stable.yaml) — тестовый Global-пул.
-- [subscription-lan-experimental.yaml](https://markkikhtenko.github.io/pale-signal/subscription-lan-experimental.yaml) — изолированный LAN-пул на `2170` серверов; все серверы входят в `AUTO`, пересечения с LAN Global удаляются.
+- [subscription-lan-experimental.yaml](https://markkikhtenko.github.io/pale-signal/subscription-lan-experimental.yaml) — изолированный LAN-пул на `2229` серверов; все серверы входят в `AUTO`, пересечения с LAN Global удаляются.
 
 Эти варианты могут меняться заметнее основных подписок и не рекомендуются как единственный рабочий профиль.
 <!-- LAN-EXPERIMENTAL:END -->
