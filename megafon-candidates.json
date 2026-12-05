@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-04 12:41:21 МСК",
+  "updated": "2026-12-05 18:16:45 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
+      "checked_at": "2026-12-05 18:16:45 МСК",
       "github_https": "PASS",
-      "latency_ms": 638,
+      "latency_ms": 439,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #40",
+        "name": "🇳🇱 The Netherlands — #67",
         "type": "vless",
         "server": "185.134.203.106",
         "port": 443,
-        "uuid": "3af3f8f0-569f-4dd3-be99-2ef4bfe7867c",
+        "uuid": "c9dcf142-10a2-4864-8359-71d4a211b512",
         "network": "tcp",
         "udp": true,
         "encryption": "none",
         "flow": "xtls-rprx-vision",
         "tls": true,
-        "servername": "api.vk.me",
-        "client-fingerprint": "chrome",
+        "servername": "1.3.3.7",
+        "client-fingerprint": "firefox",
         "reality-opts": {
           "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
           "short-id": "db04ce8bdb8900f1"
@@ -30,11 +30,11 @@
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
+      "checked_at": "2026-12-05 18:16:45 МСК",
       "github_https": "PASS",
-      "latency_ms": 1834,
+      "latency_ms": 1826,
       "proxy": {
-        "name": "[OpenRay] 🇩🇪DE-7",
+        "name": "[OpenRay] 🇩🇪DE-8",
         "type": "vless",
         "server": "91.238.123.9",
         "port": 443,
@@ -52,62 +52,13 @@
       }
     },
     {
-      "source_id": "COLORAMA_RU_SNI_BEST_VLESS",
-      "source": "coloramamoe ru-sni-best-vless.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
-      "github_https": "PASS",
-      "latency_ms": 3969,
-      "proxy": {
-        "name": "LV 🇱🇻 | @Raydikalx | D611CB",
-        "type": "vless",
-        "server": "45.38.143.210",
-        "port": 30584,
-        "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "tls": true,
-        "servername": "m.vk.com",
-        "client-fingerprint": "edge",
-        "reality-opts": {
-          "public-key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-          "short-id": "67ece882d65d0f1a"
-        }
-      }
-    },
-    {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
+      "checked_at": "2026-12-05 18:16:45 МСК",
       "github_https": "PASS",
-      "latency_ms": 3712,
+      "latency_ms": 494,
       "proxy": {
-        "name": "🇪🇸 Spain — #12",
-        "type": "vless",
-        "server": "46.28.71.247",
-        "port": 443,
-        "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "flow": "xtls-rprx-vision",
-        "tls": true,
-        "servername": "www.cloudflare.com",
-        "client-fingerprint": "firefox",
-        "reality-opts": {
-          "public-key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-          "short-id": "0dfc23fe80778c00"
-        }
-      }
-    },
-    {
-      "source_id": "RAVIRANET_PREMIUM",
-      "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
-      "github_https": "PASS",
-      "latency_ms": 726,
-      "proxy": {
-        "name": "🇮🇹 Italy — #29",
+        "name": "🇮🇹 Italy — #55",
         "type": "vless",
         "server": "82.118.16.187",
         "port": 443,
@@ -128,11 +79,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
+      "checked_at": "2026-12-05 18:16:45 МСК",
       "github_https": "PASS",
-      "latency_ms": 839,
+      "latency_ms": 1982,
       "proxy": {
-        "name": "🇵🇱 Poland — #42",
+        "name": "🇵🇱 Poland — #71",
         "type": "vless",
         "server": "82.118.22.161",
         "port": 443,
@@ -153,11 +104,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-04 12:41:21 МСК",
+      "checked_at": "2026-12-05 18:16:45 МСК",
       "github_https": "PASS",
-      "latency_ms": 736,
+      "latency_ms": 524,
       "proxy": {
-        "name": "🇵🇱 Poland — #43",
+        "name": "🇵🇱 Poland — #72",
         "type": "vless",
         "server": "82.118.22.161",
         "port": 443,
