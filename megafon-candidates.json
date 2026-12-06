@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-06 02:57:50 МСК",
+  "updated": "2026-12-06 18:19:31 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 795,
+      "latency_ms": 667,
       "proxy": {
-        "name": "🇩🇪 Germany | 🌐 [*CIDR] t.me/rjsxrd",
+        "name": "4Jadi-68ad95099b",
         "type": "vless",
-        "server": "46.149.68.20",
-        "port": 8457,
-        "uuid": "fbcfc513-04da-40dc-ae87-c48466dd1d35",
+        "server": "185.246.223.36",
+        "port": 8443,
+        "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
         "network": "tcp",
         "udp": true,
         "encryption": "none",
         "flow": "xtls-rprx-vision",
         "tls": true,
-        "servername": "ads.x5.ru",
-        "client-fingerprint": "ios",
+        "servername": "tradingview.com",
+        "client-fingerprint": "firefox",
         "reality-opts": {
-          "public-key": "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA",
-          "short-id": "802d309a6102f126"
+          "public-key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
+          "short-id": "8f3c6e2a1b5d4f09"
         }
       }
     },
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 1949,
+      "latency_ms": 1864,
       "proxy": {
-        "name": "🌐 Freenetvt 10",
+        "name": "[OpenRay] 🇩🇪DE-9",
         "type": "vless",
         "server": "91.238.123.9",
         "port": 443,
@@ -44,7 +44,7 @@
         "encryption": "none",
         "tls": true,
         "servername": "04535dt.us8.h1clayd.click",
-        "client-fingerprint": "chrome",
+        "client-fingerprint": "firefox",
         "reality-opts": {
           "public-key": "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY",
           "short-id": "ba2a3dce62b99092"
@@ -54,86 +54,81 @@
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 1371,
+      "latency_ms": 1355,
       "proxy": {
-        "name": "4FreeIran-912ea4f89a",
+        "name": "BY 🇧🇾 | @Raydikalx | 796001",
         "type": "vless",
-        "server": "185.224.210.89",
-        "port": 443,
-        "uuid": "9f8eb995-e392-41e8-94c4-ba8d84c96030",
-        "network": "tcp",
+        "server": "185.66.68.201",
+        "port": 8080,
+        "uuid": "669b15b9-a618-47a6-ab0b-6210767ba6fd",
+        "network": "xhttp",
         "udp": true,
         "encryption": "none",
-        "tls": true,
-        "servername": "google.com",
-        "client-fingerprint": "chrome",
-        "reality-opts": {
-          "public-key": "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg",
-          "short-id": "31"
+        "xhttp-opts": {
+          "path": "/",
+          "mode": "auto"
         }
       }
     },
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 3042,
+      "latency_ms": 643,
       "proxy": {
-        "name": "4Mohsen-811bfb998b",
+        "name": "🇷🇴 Romania — #85",
         "type": "vless",
-        "server": "185.222.43.175",
+        "server": "185.178.208.140",
         "port": 443,
-        "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-        "network": "ws",
+        "uuid": "23660041-3245-4df3-8906-e2dc22d141be",
+        "network": "xhttp",
         "udp": true,
         "encryption": "none",
         "tls": true,
-        "servername": "jp3.yohototo.top",
-        "client-fingerprint": "",
-        "ws-opts": {
-          "path": "/tyxyws",
-          "headers": {
-            "Host": "jp3.yohototo.top"
-          }
+        "servername": "vibedamn.ru",
+        "client-fingerprint": "firefox",
+        "xhttp-opts": {
+          "path": "/xhttp",
+          "host": "vibedamn.ru",
+          "mode": "packet-up"
         }
       }
     },
     {
-      "source_id": "RAVIRANET_PREMIUM",
-      "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "source_id": "COLORAMA_RU_SNI_BEST_VLESS",
+      "source": "coloramamoe ru-sni-best-vless.txt",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 633,
+      "latency_ms": 3943,
       "proxy": {
-        "name": "🇪🇸 Spain — #24",
+        "name": "🇱🇻 Latvia [SNI-RU] m.vk.com 2",
         "type": "vless",
-        "server": "46.28.71.247",
-        "port": 443,
-        "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+        "server": "45.38.143.210",
+        "port": 30584,
+        "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
         "network": "tcp",
         "udp": true,
         "encryption": "none",
-        "flow": "xtls-rprx-vision",
         "tls": true,
-        "servername": "www.cloudflare.com",
-        "client-fingerprint": "firefox",
+        "servername": "m.vk.com",
+        "client-fingerprint": "edge",
         "reality-opts": {
-          "public-key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-          "short-id": "0dfc23fe80778c00"
+          "public-key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+          "short-id": "67ece882d65d0f1a"
         }
       }
     },
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 622,
+      "latency_ms": 739,
       "proxy": {
-        "name": "🇮🇹 Italy — #41",
+        "name": "🇮🇹 Italy — #56",
         "type": "vless",
         "server": "82.118.16.187",
         "port": 443,
@@ -154,50 +149,25 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
+      "checked_at": "2026-12-06 18:19:31 МСК",
       "github_https": "PASS",
-      "latency_ms": 579,
+      "latency_ms": 4599,
       "proxy": {
-        "name": "🇵🇱 Poland — #61",
+        "name": "🇪🇸 Spain — #39",
         "type": "vless",
-        "server": "82.118.22.161",
+        "server": "46.28.71.247",
         "port": 443,
-        "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+        "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
         "network": "tcp",
         "udp": true,
         "encryption": "none",
         "flow": "xtls-rprx-vision",
         "tls": true,
         "servername": "www.cloudflare.com",
-        "client-fingerprint": "safari",
+        "client-fingerprint": "firefox",
         "reality-opts": {
-          "public-key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short-id": "fa3ea655619a3e78"
-        }
-      }
-    },
-    {
-      "source_id": "RAVIRANET_PREMIUM",
-      "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-06 02:57:50 МСК",
-      "github_https": "PASS",
-      "latency_ms": 2412,
-      "proxy": {
-        "name": "🇵🇱 Poland — #62",
-        "type": "vless",
-        "server": "82.118.22.161",
-        "port": 443,
-        "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "flow": "xtls-rprx-vision",
-        "tls": true,
-        "servername": "www.cloudflare.com",
-        "client-fingerprint": "chrome",
-        "reality-opts": {
-          "public-key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short-id": "fa3ea655619a3e78"
+          "public-key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+          "short-id": "0dfc23fe80778c00"
         }
       }
     }
