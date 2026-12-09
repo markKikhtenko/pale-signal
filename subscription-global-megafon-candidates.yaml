@@ -5,7 +5,40 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "[OpenRay] 🇩🇪DE-9"
+    name: "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd 3"
+    type: "vless"
+    server: "5.8.93.203"
+    port: 443
+    uuid: "9654a92d-7670-43d9-83ce-7f1bda8d2344"
+    network: "xhttp"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "challenge.worldoftanks.eu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"
+    xhttp-opts:
+      path: "/"
+      host: "challenge.worldoftanks.eu"
+      mode: "auto"
+  -
+    name: "4Sarina-55f8273ea4"
+    type: "vless"
+    server: "185.224.210.89"
+    port: 443
+    uuid: "9f8eb995-e392-41e8-94c4-ba8d84c96030"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
+      short-id: "31"
+  -
+    name: "4Mohsen-00b963570a"
     type: "vless"
     server: "91.238.123.9"
     port: 443
@@ -37,7 +70,7 @@ proxies:
     grpc-opts:
       grpc-service-name: "api.v1.StreamService"
   -
-    name: "[OpenRay] 🇦🇺AU-10"
+    name: "SE 🇸🇪 | @Raydikalx | 40E5E5"
     type: "vless"
     server: "88.216.130.35"
     port: 443
@@ -55,20 +88,23 @@ proxies:
     grpc-opts:
       grpc-service-name: "sync.v1.RelayService"
   -
-    name: "🇩🇪 Germany, Frankfurt am Main | [BL]"
+    name: "🇳🇱 The Netherlands — #46"
     type: "vless"
-    server: "185.248.143.193"
+    server: "188.225.84.213"
     port: 443
-    uuid: "1424f95b-c05f-43c8-b43c-6eb6c8f87066"
+    uuid: "cc3fa73b-9971-4743-8990-d66ab5acf365"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "guoshuaitkdg2.chujunwenhua.cc"
-    client-fingerprint: "safari"
+    servername: "dzen.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
+      short-id: "4e61dc657dc27e0a"
   -
-    name: "🇳🇱 The Netherlands — #55"
+    name: "🇳🇱 The Netherlands — #48"
     type: "vless"
     server: "188.225.84.213"
     port: 443
@@ -95,44 +131,28 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "dzen.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
-      short-id: "4e61dc657dc27e0a"
-  -
-    name: "🇳🇱 The Netherlands — #54"
-    type: "vless"
-    server: "188.225.84.213"
-    port: 443
-    uuid: "cc3fa73b-9971-4743-8990-d66ab5acf365"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "ok.ru"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs"
-      short-id: "8c0c9c38452f4c74"
-  -
-    name: "🇳🇱 The Netherlands — #51"
-    type: "vless"
-    server: "188.225.84.213"
-    port: 443
-    uuid: "cc3fa73b-9971-4743-8990-d66ab5acf365"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "dzen.ru"
     client-fingerprint: "edge"
     reality-opts:
       public-key: "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM"
       short-id: "4e61dc657dc27e0a"
   -
-    name: "🇮🇹 Italy — #39"
+    name: "🇪🇸 Spain — #18"
+    type: "vless"
+    server: "46.28.71.247"
+    port: 443
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
+  -
+    name: "🇮🇹 Italy — #36"
     type: "vless"
     server: "82.118.16.187"
     port: 443
@@ -147,20 +167,55 @@ proxies:
     reality-opts:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
       short-id: "cd6065902eea7a02"
+  -
+    name: "🇵🇱 Poland — #59"
+    type: "vless"
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
+  -
+    name: "🇵🇱 Poland — #60"
+    type: "vless"
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "[OpenRay] 🇩🇪DE-9"
+      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd 3"
+      - "4Sarina-55f8273ea4"
+      - "4Mohsen-00b963570a"
       - "SE 🇸🇪 | @Raydikalx | 84CB62"
-      - "[OpenRay] 🇦🇺AU-10"
-      - "🇩🇪 Germany, Frankfurt am Main | [BL]"
-      - "🇳🇱 The Netherlands — #55"
+      - "SE 🇸🇪 | @Raydikalx | 40E5E5"
+      - "🇳🇱 The Netherlands — #46"
+      - "🇳🇱 The Netherlands — #48"
       - "🇳🇱 The Netherlands — #50"
-      - "🇳🇱 The Netherlands — #54"
-      - "🇳🇱 The Netherlands — #51"
-      - "🇮🇹 Italy — #39"
+      - "🇪🇸 Spain — #18"
+      - "🇮🇹 Italy — #36"
+      - "🇵🇱 Poland — #59"
+      - "🇵🇱 Poland — #60"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -169,15 +224,18 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "[OpenRay] 🇩🇪DE-9"
+      - "Бесплатный VPN tg:VLESSFORU 🇺🇸 t.me/rjsxrd 3"
+      - "4Sarina-55f8273ea4"
+      - "4Mohsen-00b963570a"
       - "SE 🇸🇪 | @Raydikalx | 84CB62"
-      - "[OpenRay] 🇦🇺AU-10"
-      - "🇩🇪 Germany, Frankfurt am Main | [BL]"
-      - "🇳🇱 The Netherlands — #55"
+      - "SE 🇸🇪 | @Raydikalx | 40E5E5"
+      - "🇳🇱 The Netherlands — #46"
+      - "🇳🇱 The Netherlands — #48"
       - "🇳🇱 The Netherlands — #50"
-      - "🇳🇱 The Netherlands — #54"
-      - "🇳🇱 The Netherlands — #51"
-      - "🇮🇹 Italy — #39"
+      - "🇪🇸 Spain — #18"
+      - "🇮🇹 Italy — #36"
+      - "🇵🇱 Poland — #59"
+      - "🇵🇱 Poland — #60"
   -
     name: "PROXY"
     type: "select"
