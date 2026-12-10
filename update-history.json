@@ -1,85 +1,6 @@
 {
   "runs": [
     {
-      "updated_at": "2026-12-04 12:39:09 МСК",
-      "counts": {
-        "all": 8119,
-        "ru": 1699,
-        "global": 6470,
-        "global_5k": 2116,
-        "lan_5k": 5000,
-        "lan_global": 5157,
-        "bs_safe": 1321,
-        "mobile": 115,
-        "zapret": 2803
-      },
-      "changes": {
-        "all": {
-          "old": 9331,
-          "new": 8119,
-          "added": 1268,
-          "removed": 2480,
-          "delta": -1212
-        },
-        "ru": {
-          "old": 2065,
-          "new": 1699,
-          "added": 253,
-          "removed": 619,
-          "delta": -366
-        },
-        "global": {
-          "old": 7316,
-          "new": 6470,
-          "added": 1098,
-          "removed": 1944,
-          "delta": -846
-        },
-        "global_5k": {
-          "old": 2589,
-          "new": 2116,
-          "added": 593,
-          "removed": 1066,
-          "delta": -473
-        },
-        "lan_5k": {
-          "old": 5000,
-          "new": 5000,
-          "added": 786,
-          "removed": 786,
-          "delta": 0
-        },
-        "lan_global": {
-          "old": 5364,
-          "new": 5157,
-          "added": 529,
-          "removed": 736,
-          "delta": -207
-        },
-        "lan_experimental": {
-          "old": 2229,
-          "new": 2229,
-          "added": 0,
-          "removed": 0,
-          "delta": 0
-        },
-        "bs_safe": {
-          "old": 1680,
-          "new": 1321,
-          "added": 338,
-          "removed": 697,
-          "delta": -359
-        },
-        "zapret": {
-          "old": 2758,
-          "new": 2803,
-          "added": 592,
-          "removed": 547,
-          "delta": 45
-        }
-      }
-    },
-    {
       "updated_at": "2026-12-05 03:42:35 МСК",
       "counts": {
         "all": 7845,
@@ -787,6 +708,85 @@
           "added": 359,
           "removed": 321,
           "delta": 38
+        }
+      }
+    },
+    {
+      "updated_at": "2026-12-11 01:05:39 МСК",
+      "counts": {
+        "all": 7788,
+        "ru": 1517,
+        "global": 6321,
+        "global_5k": 1653,
+        "lan_5k": 5000,
+        "lan_global": 5127,
+        "bs_safe": 1285,
+        "mobile": 72,
+        "zapret": 2729
+      },
+      "changes": {
+        "all": {
+          "old": 7423,
+          "new": 7788,
+          "added": 1578,
+          "removed": 1213,
+          "delta": 365
+        },
+        "ru": {
+          "old": 1567,
+          "new": 1517,
+          "added": 201,
+          "removed": 251,
+          "delta": -50
+        },
+        "global": {
+          "old": 5904,
+          "new": 6321,
+          "added": 1412,
+          "removed": 995,
+          "delta": 417
+        },
+        "global_5k": {
+          "old": 1678,
+          "new": 1653,
+          "added": 311,
+          "removed": 336,
+          "delta": -25
+        },
+        "lan_5k": {
+          "old": 4993,
+          "new": 5000,
+          "added": 603,
+          "removed": 596,
+          "delta": 7
+        },
+        "lan_global": {
+          "old": 4993,
+          "new": 5127,
+          "added": 688,
+          "removed": 554,
+          "delta": 134
+        },
+        "lan_experimental": {
+          "old": 2190,
+          "new": 2190,
+          "added": 0,
+          "removed": 0,
+          "delta": 0
+        },
+        "bs_safe": {
+          "old": 1334,
+          "new": 1285,
+          "added": 227,
+          "removed": 276,
+          "delta": -49
+        },
+        "zapret": {
+          "old": 2787,
+          "new": 2729,
+          "added": 458,
+          "removed": 516,
+          "delta": -58
         }
       }
     }
