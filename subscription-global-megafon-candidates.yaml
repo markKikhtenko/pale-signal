@@ -5,22 +5,7 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "KZ 🇰🇿 | @Raydikalx | 4E618E"
-    type: "vless"
-    server: "185.224.210.89"
-    port: 443
-    uuid: "9f8eb995-e392-41e8-94c4-ba8d84c96030"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "google.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
-      short-id: "31"
-  -
-    name: "4Jadi-b62e655bf4"
+    name: "[OpenRay] 🇩🇪DE-7"
     type: "vless"
     server: "91.238.123.9"
     port: 443
@@ -30,12 +15,40 @@ proxies:
     encryption: "none"
     tls: true
     servername: "04535dt.us8.h1clayd.click"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     reality-opts:
       public-key: "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY"
       short-id: "ba2a3dce62b99092"
   -
-    name: "🇪🇸 Spain — #13"
+    name: "[OpenRay] 🇩🇪DE-95"
+    type: "vless"
+    server: "185.222.43.175"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    network: "ws"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: ""
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  -
+    name: "[OpenRay] 🇧🇾BY-1"
+    type: "vless"
+    server: "185.66.68.201"
+    port: 8080
+    uuid: "669b15b9-a618-47a6-ab0b-6210767ba6fd"
+    network: "xhttp"
+    udp: true
+    encryption: "none"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  -
+    name: "🇪🇸 Spain — #36"
     type: "vless"
     server: "46.28.71.247"
     port: 443
@@ -51,7 +64,7 @@ proxies:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
   -
-    name: "🇮🇹 Italy — #27"
+    name: "🇮🇹 Italy — #48"
     type: "vless"
     server: "82.118.16.187"
     port: 443
@@ -67,7 +80,7 @@ proxies:
       public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
       short-id: "cd6065902eea7a02"
   -
-    name: "🇵🇱 Poland — #43"
+    name: "🇵🇱 Poland — #60"
     type: "vless"
     server: "82.118.22.161"
     port: 443
@@ -87,11 +100,12 @@ proxy-groups:
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "KZ 🇰🇿 | @Raydikalx | 4E618E"
-      - "4Jadi-b62e655bf4"
-      - "🇪🇸 Spain — #13"
-      - "🇮🇹 Italy — #27"
-      - "🇵🇱 Poland — #43"
+      - "[OpenRay] 🇩🇪DE-7"
+      - "[OpenRay] 🇩🇪DE-95"
+      - "[OpenRay] 🇧🇾BY-1"
+      - "🇪🇸 Spain — #36"
+      - "🇮🇹 Italy — #48"
+      - "🇵🇱 Poland — #60"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -100,11 +114,12 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "KZ 🇰🇿 | @Raydikalx | 4E618E"
-      - "4Jadi-b62e655bf4"
-      - "🇪🇸 Spain — #13"
-      - "🇮🇹 Italy — #27"
-      - "🇵🇱 Poland — #43"
+      - "[OpenRay] 🇩🇪DE-7"
+      - "[OpenRay] 🇩🇪DE-95"
+      - "[OpenRay] 🇧🇾BY-1"
+      - "🇪🇸 Spain — #36"
+      - "🇮🇹 Italy — #48"
+      - "🇵🇱 Poland — #60"
   -
     name: "PROXY"
     type: "select"
