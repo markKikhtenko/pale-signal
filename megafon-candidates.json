@@ -1,53 +1,60 @@
 {
-  "updated": "2026-12-14 00:00:28 МСК",
+  "updated": "2026-12-15 03:29:27 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 1193,
+      "latency_ms": 825,
       "proxy": {
-        "name": "[OpenRay] 🇩🇪DE-7",
+        "name": "🇪🇪 Estonia [*CIDR] VK t.me/rjsxrd",
         "type": "vless",
-        "server": "91.238.123.9",
-        "port": 443,
-        "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-        "network": "tcp",
+        "server": "185.86.145.216",
+        "port": 10458,
+        "uuid": "fb54f31a-5b81-43a5-a838-169d924c9fac",
+        "network": "xhttp",
         "udp": true,
         "encryption": "none",
         "tls": true,
-        "servername": "04535dt.us8.h1clayd.click",
-        "client-fingerprint": "firefox",
+        "servername": "max.ru",
+        "client-fingerprint": "random",
         "reality-opts": {
-          "public-key": "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY",
-          "short-id": "ba2a3dce62b99092"
+          "public-key": "NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E",
+          "short-id": "67ca97db5f330f5f"
+        },
+        "xhttp-opts": {
+          "path": "/aFlS06iNEzhdEdIa",
+          "mode": "auto"
         }
       }
     },
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 1259,
+      "latency_ms": 842,
       "proxy": {
-        "name": "[OpenRay] 🇩🇪DE-95",
+        "name": "🇩🇪 Germany — #22",
         "type": "vless",
-        "server": "185.222.43.175",
+        "server": "95.129.236.54",
         "port": 443,
-        "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+        "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
         "network": "ws",
         "udp": true,
         "encryption": "none",
         "tls": true,
-        "servername": "jp3.yohototo.top",
-        "client-fingerprint": "",
+        "servername": "lk.nehtar.online",
+        "client-fingerprint": "firefox",
+        "alpn": [
+          "http/1.1"
+        ],
         "ws-opts": {
-          "path": "/tyxyws",
+          "path": "/gateway/v1/ws/664a6330e44c11cef47aba817f840caa",
           "headers": {
-            "Host": "jp3.yohototo.top"
+            "Host": "lk.nehtar.online"
           }
         }
       }
@@ -55,32 +62,40 @@
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 486,
+      "latency_ms": 890,
       "proxy": {
-        "name": "[OpenRay] 🇧🇾BY-1",
+        "name": "🇳🇱 The Netherlands — #50",
         "type": "vless",
-        "server": "185.66.68.201",
-        "port": 8080,
-        "uuid": "669b15b9-a618-47a6-ab0b-6210767ba6fd",
-        "network": "xhttp",
+        "server": "95.129.236.171",
+        "port": 443,
+        "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
+        "network": "ws",
         "udp": true,
         "encryption": "none",
-        "xhttp-opts": {
-          "path": "/",
-          "mode": "auto"
+        "tls": true,
+        "servername": "gateway.console.pc-club.app",
+        "client-fingerprint": "firefox",
+        "alpn": [
+          "http/1.1"
+        ],
+        "ws-opts": {
+          "path": "/gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31",
+          "headers": {
+            "Host": "gateway.console.pc-club.app"
+          }
         }
       }
     },
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 5101,
+      "latency_ms": 574,
       "proxy": {
-        "name": "🇪🇸 Spain — #36",
+        "name": "🇪🇸 Spain — #25",
         "type": "vless",
         "server": "46.28.71.247",
         "port": 443,
@@ -101,11 +116,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 498,
+      "latency_ms": 495,
       "proxy": {
-        "name": "🇮🇹 Italy — #48",
+        "name": "🇮🇹 Italy — #38",
         "type": "vless",
         "server": "82.118.16.187",
         "port": 443,
@@ -126,11 +141,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-14 00:00:28 МСК",
+      "checked_at": "2026-12-15 03:29:27 МСК",
       "github_https": "PASS",
-      "latency_ms": 885,
+      "latency_ms": 502,
       "proxy": {
-        "name": "🇵🇱 Poland — #60",
+        "name": "🇵🇱 Poland — #52",
         "type": "vless",
         "server": "82.118.22.161",
         "port": 443,
