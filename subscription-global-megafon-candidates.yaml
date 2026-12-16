@@ -5,22 +5,23 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "[OpenRay] 🇩🇪DE-5"
+    name: "[OpenRay] 🇺🇸US-30"
     type: "vless"
-    server: "91.238.123.9"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    server: "185.215.133.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     udp: true
     encryption: "none"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "04535dt.us8.h1clayd.click"
-    client-fingerprint: "firefox"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY"
-      short-id: "ba2a3dce62b99092"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "4Kian-f6a296ee61"
+    name: "4Mohsen-2e7e3df9e2"
     type: "vless"
     server: "91.238.123.35"
     port: 443
@@ -35,63 +36,25 @@ proxies:
       public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
       short-id: "3c32e1d148f1b29c"
   -
-    name: "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR] t.me/rjsxrd 4"
+    name: "[OpenRay] 🇧🇾BY-1"
     type: "vless"
-    server: "195.10.205.225"
-    port: 8503
-    uuid: "9360ee71-271c-40f2-9252-579aa5b5ccc5"
-    network: "tcp"
+    server: "185.66.68.201"
+    port: 8080
+    uuid: "669b15b9-a618-47a6-ab0b-6210767ba6fd"
+    network: "xhttp"
     udp: true
     encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "tuzema.karzino-connected.com"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  -
-    name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd"
-    type: "vless"
-    server: "188.68.220.238"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "tea-notes.online"
-    client-fingerprint: "ios"
-    reality-opts:
-      public-key: "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do"
-      short-id: "9b4763fb945788d6"
-  -
-    name: "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd 3"
-    type: "vless"
-    server: "188.68.220.238"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "tea-notes.online"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do"
-      short-id: "9b4763fb945788d6"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "[OpenRay] 🇩🇪DE-5"
-      - "4Kian-f6a296ee61"
-      - "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR] t.me/rjsxrd 4"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd 3"
+      - "[OpenRay] 🇺🇸US-30"
+      - "4Mohsen-2e7e3df9e2"
+      - "[OpenRay] 🇧🇾BY-1"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -100,11 +63,9 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "[OpenRay] 🇩🇪DE-5"
-      - "4Kian-f6a296ee61"
-      - "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR] t.me/rjsxrd 4"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd"
-      - "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR] t.me/rjsxrd 3"
+      - "[OpenRay] 🇺🇸US-30"
+      - "4Mohsen-2e7e3df9e2"
+      - "[OpenRay] 🇧🇾BY-1"
   -
     name: "PROXY"
     type: "select"
