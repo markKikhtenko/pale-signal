@@ -21,7 +21,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "[OpenRay] 🇺🇸US-765"
+    name: "US 🇺🇸 | @Raydikalx | 58A726"
     type: "vless"
     server: "216.152.155.194"
     port: 52014
@@ -37,7 +37,38 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "🇳🇱 The Netherlands — #34"
+    name: "4Mohsen-2e7e3df9e2"
+    type: "vless"
+    server: "91.238.123.35"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  -
+    name: "🇺🇸 United States [*CIDR] t.me/rjsxrd 2"
+    type: "vless"
+    server: "157.22.192.233"
+    port: 443
+    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.wildberries.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
+      short-id: "843f1527bf032568"
+  -
+    name: "🇳🇱 The Netherlands — #37"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -52,31 +83,16 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  -
-    name: "🇳🇱 The Netherlands — #35"
-    type: "vless"
-    server: "51.158.206.26"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
       - "US 🇺🇸 | @Raydikalx | 296AB8"
-      - "[OpenRay] 🇺🇸US-765"
-      - "🇳🇱 The Netherlands — #34"
-      - "🇳🇱 The Netherlands — #35"
+      - "US 🇺🇸 | @Raydikalx | 58A726"
+      - "4Mohsen-2e7e3df9e2"
+      - "🇺🇸 United States [*CIDR] t.me/rjsxrd 2"
+      - "🇳🇱 The Netherlands — #37"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -86,9 +102,10 @@ proxy-groups:
     type: "select"
     proxies:
       - "US 🇺🇸 | @Raydikalx | 296AB8"
-      - "[OpenRay] 🇺🇸US-765"
-      - "🇳🇱 The Netherlands — #34"
-      - "🇳🇱 The Netherlands — #35"
+      - "US 🇺🇸 | @Raydikalx | 58A726"
+      - "4Mohsen-2e7e3df9e2"
+      - "🇺🇸 United States [*CIDR] t.me/rjsxrd 2"
+      - "🇳🇱 The Netherlands — #37"
   -
     name: "PROXY"
     type: "select"
