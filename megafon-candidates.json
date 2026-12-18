@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18 00:54:14 МСК",
+  "updated": "2026-12-18 15:06:17 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-18 00:54:14 МСК",
+      "checked_at": "2026-12-18 15:06:17 МСК",
       "github_https": "PASS",
-      "latency_ms": 106,
+      "latency_ms": 108,
       "proxy": {
         "name": "US 🇺🇸 | @Raydikalx | 296AB8",
         "type": "vless",
@@ -30,9 +30,9 @@
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-18 00:54:14 МСК",
+      "checked_at": "2026-12-18 15:06:17 МСК",
       "github_https": "PASS",
-      "latency_ms": 362,
+      "latency_ms": 259,
       "proxy": {
         "name": "US 🇺🇸 | @Raydikalx | 58A726",
         "type": "vless",
@@ -53,42 +53,62 @@
       }
     },
     {
-      "source_id": "RAVIRANET_PREMIUM",
-      "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-18 00:54:14 МСК",
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-12-18 15:06:17 МСК",
       "github_https": "PASS",
-      "latency_ms": 1601,
+      "latency_ms": 706,
       "proxy": {
-        "name": "🇫🇮 Finland — #17",
+        "name": "HU 🇭🇺 | @Raydikalx | DD7EF1",
         "type": "vless",
-        "server": "185.178.208.167",
+        "server": "87.229.35.7",
+        "port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "cloudflare.com",
+        "client-fingerprint": "chrome",
+        "reality-opts": {
+          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short-id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-12-18 15:06:17 МСК",
+      "github_https": "PASS",
+      "latency_ms": 1334,
+      "proxy": {
+        "name": "4Kian-f6a296ee61",
+        "type": "vless",
+        "server": "91.238.123.35",
         "port": 443,
-        "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
-        "network": "ws",
+        "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+        "network": "tcp",
         "udp": true,
         "encryption": "none",
         "tls": true,
-        "servername": "trx.tools",
-        "client-fingerprint": "edge",
-        "alpn": [
-          "http/1.1"
-        ],
-        "ws-opts": {
-          "path": "/api/v2/partner-ddg/",
-          "headers": {
-            "Host": "s677777.autokupol.ru"
-          }
+        "servername": "8d3887t.nl25.h1clayd.shop",
+        "client-fingerprint": "chrome",
+        "reality-opts": {
+          "public-key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
+          "short-id": "3c32e1d148f1b29c"
         }
       }
     },
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-18 00:54:14 МСК",
+      "checked_at": "2026-12-18 15:06:17 МСК",
       "github_https": "PASS",
-      "latency_ms": 604,
+      "latency_ms": 615,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #29",
+        "name": "🇳🇱 The Netherlands — #44",
         "type": "vless",
         "server": "51.158.206.34",
         "port": 23576,
@@ -109,11 +129,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-18 00:54:14 МСК",
+      "checked_at": "2026-12-18 15:06:17 МСК",
       "github_https": "PASS",
-      "latency_ms": 606,
+      "latency_ms": 629,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #30",
+        "name": "🇳🇱 The Netherlands — #45",
         "type": "vless",
         "server": "51.158.206.26",
         "port": 23576,
