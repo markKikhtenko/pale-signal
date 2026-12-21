@@ -5,55 +5,7 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "🇧🇬 Bulgaria — #13"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 443
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "xhttp"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "dearsail.com"
-    client-fingerprint: "firefox"
-    xhttp-opts:
-      path: "/api/v1/upload"
-      host: "dearsail.com"
-      mode: "auto"
-  -
-    name: "🇩🇪 Germany — #34"
-    type: "vless"
-    server: "79.174.92.101"
-    port: 443
-    uuid: "385be406-5896-48fc-ad87-9db8da9a0e71"
-    network: "xhttp"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "wh.ducksapi.com"
-    client-fingerprint: "chrome"
-    xhttp-opts:
-      path: "/stream"
-      host: "wh.ducksapi.com"
-      mode: "stream-one"
-  -
-    name: "4FreeIran-dc79ff7082"
-    type: "vless"
-    server: "91.132.190.191"
-    port: 443
-    uuid: "86fc90d5-67de-46cb-b1b9-c98067c80df9"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.wildberries.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
-      short-id: "793396d68d218397"
-  -
-    name: "🇳🇱 The Netherlands — #49"
+    name: "🇳🇱 The Netherlands — #54"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -69,7 +21,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
   -
-    name: "🇳🇱 The Netherlands — #50"
+    name: "🇳🇱 The Netherlands — #55"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -85,7 +37,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
   -
-    name: "🇳🇱 The Netherlands — #52"
+    name: "🇳🇱 The Netherlands — #57"
     type: "vless"
     server: "51.158.206.26"
     port: 23576
@@ -101,7 +53,7 @@ proxies:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
   -
-    name: "🇳🇱 The Netherlands — #53"
+    name: "🇳🇱 The Netherlands — #58"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -121,13 +73,10 @@ proxy-groups:
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "🇧🇬 Bulgaria — #13"
-      - "🇩🇪 Germany — #34"
-      - "4FreeIran-dc79ff7082"
-      - "🇳🇱 The Netherlands — #49"
-      - "🇳🇱 The Netherlands — #50"
-      - "🇳🇱 The Netherlands — #52"
-      - "🇳🇱 The Netherlands — #53"
+      - "🇳🇱 The Netherlands — #54"
+      - "🇳🇱 The Netherlands — #55"
+      - "🇳🇱 The Netherlands — #57"
+      - "🇳🇱 The Netherlands — #58"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -136,13 +85,10 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "🇧🇬 Bulgaria — #13"
-      - "🇩🇪 Germany — #34"
-      - "4FreeIran-dc79ff7082"
-      - "🇳🇱 The Netherlands — #49"
-      - "🇳🇱 The Netherlands — #50"
-      - "🇳🇱 The Netherlands — #52"
-      - "🇳🇱 The Netherlands — #53"
+      - "🇳🇱 The Netherlands — #54"
+      - "🇳🇱 The Netherlands — #55"
+      - "🇳🇱 The Netherlands — #57"
+      - "🇳🇱 The Netherlands — #58"
   -
     name: "PROXY"
     type: "select"

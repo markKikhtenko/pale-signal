@@ -1,90 +1,15 @@
 {
-  "updated": "2026-12-21 00:13:48 МСК",
+  "updated": "2026-12-21 17:13:06 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
-      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
-      "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
-      "github_https": "PASS",
-      "latency_ms": 1027,
-      "proxy": {
-        "name": "🇧🇬 Bulgaria — #13",
-        "type": "vless",
-        "server": "185.86.145.118",
-        "port": 443,
-        "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-        "network": "xhttp",
-        "udp": true,
-        "encryption": "none",
-        "tls": true,
-        "servername": "dearsail.com",
-        "client-fingerprint": "firefox",
-        "xhttp-opts": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        }
-      }
-    },
-    {
-      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
-      "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
-      "github_https": "PASS",
-      "latency_ms": 1484,
-      "proxy": {
-        "name": "🇩🇪 Germany — #34",
-        "type": "vless",
-        "server": "79.174.92.101",
-        "port": 443,
-        "uuid": "385be406-5896-48fc-ad87-9db8da9a0e71",
-        "network": "xhttp",
-        "udp": true,
-        "encryption": "none",
-        "tls": true,
-        "servername": "wh.ducksapi.com",
-        "client-fingerprint": "chrome",
-        "xhttp-opts": {
-          "path": "/stream",
-          "host": "wh.ducksapi.com",
-          "mode": "stream-one"
-        }
-      }
-    },
-    {
-      "source_id": "COLORAMA_WHITELIST_VLESS",
-      "source": "coloramamoe whitelist-vless.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
-      "github_https": "PASS",
-      "latency_ms": 916,
-      "proxy": {
-        "name": "4FreeIran-dc79ff7082",
-        "type": "vless",
-        "server": "91.132.190.191",
-        "port": 443,
-        "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "flow": "xtls-rprx-vision",
-        "tls": true,
-        "servername": "www.wildberries.ru",
-        "client-fingerprint": "chrome",
-        "reality-opts": {
-          "public-key": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
-          "short-id": "793396d68d218397"
-        }
-      }
-    },
-    {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
+      "checked_at": "2026-12-21 17:13:06 МСК",
       "github_https": "PASS",
-      "latency_ms": 490,
+      "latency_ms": 635,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #49",
+        "name": "🇳🇱 The Netherlands — #54",
         "type": "vless",
         "server": "51.158.206.34",
         "port": 23576,
@@ -105,11 +30,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
+      "checked_at": "2026-12-21 17:13:06 МСК",
       "github_https": "PASS",
-      "latency_ms": 481,
+      "latency_ms": 624,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #50",
+        "name": "🇳🇱 The Netherlands — #55",
         "type": "vless",
         "server": "51.158.206.26",
         "port": 23576,
@@ -130,11 +55,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
+      "checked_at": "2026-12-21 17:13:06 МСК",
       "github_https": "PASS",
-      "latency_ms": 485,
+      "latency_ms": 593,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #52",
+        "name": "🇳🇱 The Netherlands — #57",
         "type": "vless",
         "server": "51.158.206.26",
         "port": 23576,
@@ -155,11 +80,11 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-21 00:13:48 МСК",
+      "checked_at": "2026-12-21 17:13:06 МСК",
       "github_https": "PASS",
-      "latency_ms": 490,
+      "latency_ms": 604,
       "proxy": {
-        "name": "🇳🇱 The Netherlands — #53",
+        "name": "🇳🇱 The Netherlands — #58",
         "type": "vless",
         "server": "51.158.206.34",
         "port": 23576,
