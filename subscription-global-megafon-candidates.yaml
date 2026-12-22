@@ -5,21 +5,21 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "🇧🇬 Bulgaria — #6"
+    name: "US 🇺🇸 | @Raydikalx | 43BD68"
     type: "vless"
-    server: "185.86.145.118"
-    port: 443
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "xhttp"
+    server: "185.215.133.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
     udp: true
     encryption: "none"
+    flow: "xtls-rprx-vision"
     tls: true
-    servername: "dearsail.com"
-    client-fingerprint: "safari"
-    xhttp-opts:
-      path: "/api/v1/upload"
-      host: "dearsail.com"
-      mode: "auto"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   -
     name: "PT 🇵🇹 | @Raydikalx | C910F3"
     type: "vless"
@@ -37,9 +37,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "HU 🇭🇺 | @Raydikalx | 0F3AD2"
+    name: "US 🇺🇸 | @Raydikalx | AD247F"
     type: "vless"
-    server: "87.229.35.16"
+    server: "216.152.155.89"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -53,47 +53,30 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "🇧🇬 Bulgaria — #12"
+    name: "NL 🇳🇱 | @Raydikalx | 0DA728"
     type: "vless"
-    server: "185.86.145.118"
-    port: 443
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "xhttp"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "dearsail.com"
-    client-fingerprint: "chrome"
-    xhttp-opts:
-      path: "/api/v1/upload"
-      host: "dearsail.com"
-      mode: "auto"
-  -
-    name: "🇵🇱 Poland — #46"
-    type: "vless"
-    server: "82.118.22.161"
-    port: 443
-    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    server: "147.90.31.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "safari"
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
-      short-id: "fa3ea655619a3e78"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "🇧🇬 Bulgaria — #6"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
       - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "HU 🇭🇺 | @Raydikalx | 0F3AD2"
-      - "🇧🇬 Bulgaria — #12"
-      - "🇵🇱 Poland — #46"
+      - "US 🇺🇸 | @Raydikalx | AD247F"
+      - "NL 🇳🇱 | @Raydikalx | 0DA728"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -102,11 +85,10 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "🇧🇬 Bulgaria — #6"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
       - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "HU 🇭🇺 | @Raydikalx | 0F3AD2"
-      - "🇧🇬 Bulgaria — #12"
-      - "🇵🇱 Poland — #46"
+      - "US 🇺🇸 | @Raydikalx | AD247F"
+      - "NL 🇳🇱 | @Raydikalx | 0DA728"
   -
     name: "PROXY"
     type: "select"
