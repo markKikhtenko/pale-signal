@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:49:42 МСК",
+  "updated_at": "2026-12-23 16:07:54 МСК",
   "sources": {
     "HIZTIN_VLESS_PO_GRIBI": {
       "name": "hiztin/VLESS-PO-GRIBI pages 1-25",
@@ -7,20 +7,19 @@
         {
           "page": 1,
           "protocols": {
-            "ss": 160,
-            "vless": 37,
-            "vmess": 3
+            "ss": 161,
+            "vless": 17,
+            "vmess": 22
           },
           "valid": {
-            "ss": 159,
-            "vless": 37,
-            "vmess": 2
+            "ss": 160,
+            "vless": 17,
+            "vmess": 22
           },
           "invalid": {
-            "ss": 1,
-            "vmess": 1
+            "ss": 1
           },
-          "valid_vless": 37,
+          "valid_vless": 17,
           "invalid_vless": 0
         },
         {
@@ -73,53 +72,52 @@
         {
           "page": 5,
           "protocols": {
-            "ss": 115,
-            "vless": 60,
-            "vmess": 25
+            "vless": 64,
+            "ss": 103,
+            "vmess": 33
           },
           "valid": {
-            "ss": 115,
-            "vless": 55,
-            "vmess": 17
+            "vless": 58,
+            "ss": 101,
+            "vmess": 26
           },
           "invalid": {
-            "vmess": 8,
-            "vless": 5
+            "vless": 6,
+            "vmess": 7,
+            "ss": 2
           },
-          "valid_vless": 55,
-          "invalid_vless": 5
+          "valid_vless": 58,
+          "invalid_vless": 6
         },
         {
           "page": 6,
           "protocols": {
-            "vmess": 34,
-            "ss": 106,
-            "vless": 4
+            "ss": 100,
+            "vless": 6,
+            "vmess": 31
           },
           "valid": {
-            "vmess": 34,
-            "ss": 106,
-            "vless": 2
+            "ss": 100,
+            "vless": 6,
+            "vmess": 31
           },
-          "invalid": {
-            "vless": 2
-          },
-          "valid_vless": 2,
-          "invalid_vless": 2
+          "invalid": {},
+          "valid_vless": 6,
+          "invalid_vless": 0
         },
         {
           "page": 7,
           "protocols": {
-            "vless": 68
+            "vless": 49
           },
           "valid": {
-            "vless": 65
+            "vless": 48
           },
           "invalid": {
-            "vless": 3
+            "vless": 1
           },
-          "valid_vless": 65,
-          "invalid_vless": 3
+          "valid_vless": 48,
+          "invalid_vless": 1
         },
         {
           "page": 8,
@@ -184,13 +182,13 @@
         {
           "page": 12,
           "protocols": {
-            "vless": 61
+            "vless": 40
           },
           "valid": {
-            "vless": 61
+            "vless": 40
           },
           "invalid": {},
-          "valid_vless": 61,
+          "valid_vless": 40,
           "invalid_vless": 0
         },
         {
@@ -250,18 +248,18 @@
         {
           "page": 17,
           "protocols": {
-            "vless": 166,
-            "ss": 34
+            "vless": 162,
+            "ss": 38
           },
           "valid": {
-            "vless": 160,
-            "ss": 33
+            "vless": 156,
+            "ss": 37
           },
           "invalid": {
             "vless": 6,
             "ss": 1
           },
-          "valid_vless": 160,
+          "valid_vless": 156,
           "invalid_vless": 6
         },
         {
@@ -284,24 +282,24 @@
             "vless": 200
           },
           "valid": {
-            "vless": 118
+            "vless": 117
           },
           "invalid": {
-            "vless": 82
+            "vless": 83
           },
-          "valid_vless": 118,
-          "invalid_vless": 82
+          "valid_vless": 117,
+          "invalid_vless": 83
         },
         {
           "page": 20,
           "protocols": {
-            "vless": 61
+            "vless": 40
           },
           "valid": {
-            "vless": 61
+            "vless": 40
           },
           "invalid": {},
-          "valid_vless": 61,
+          "valid_vless": 40,
           "invalid_vless": 0
         },
         {
@@ -352,17 +350,17 @@
         {
           "page": 24,
           "protocols": {
-            "vless": 66,
-            "vmess": 42
+            "vless": 81,
+            "vmess": 59
           },
           "valid": {
-            "vless": 66,
-            "vmess": 41
+            "vless": 81,
+            "vmess": 54
           },
           "invalid": {
-            "vmess": 1
+            "vmess": 5
           },
-          "valid_vless": 66,
+          "valid_vless": 81,
           "invalid_vless": 0
         },
         {
@@ -382,45 +380,45 @@
       ],
       "page_count": 25,
       "protocols": {
-        "ss": 1895,
-        "vless": 2053,
-        "vmess": 289
+        "ss": 1882,
+        "vless": 1989,
+        "vmess": 330
       },
       "valid": {
-        "ss": 1765,
-        "vless": 1893,
-        "vmess": 277
+        "ss": 1750,
+        "vless": 1831,
+        "vmess": 316
       },
       "invalid": {
-        "ss": 130,
-        "vmess": 12,
-        "vless": 160
+        "ss": 132,
+        "vless": 158,
+        "vmess": 14
       },
-      "valid_vless": 1893,
-      "invalid_vless": 160
+      "valid_vless": 1831,
+      "invalid_vless": 158
     }
   },
   "pages": 25,
   "valid": {
-    "vless": 1893,
-    "vmess": 277,
-    "ss": 1765
+    "vless": 1831,
+    "vmess": 316,
+    "ss": 1750
   },
   "invalid": {
-    "vless": 160,
-    "vmess": 12,
-    "ss": 130
+    "vless": 158,
+    "vmess": 14,
+    "ss": 132
   },
-  "valid_vless": 1893,
-  "invalid_vless": 160,
-  "duplicates": 1109,
-  "blocked": 108,
-  "published": 2718,
+  "valid_vless": 1831,
+  "invalid_vless": 158,
+  "duplicates": 1112,
+  "blocked": 34,
+  "published": 2751,
   "published_protocols": {
-    "vless": 1522,
-    "vmess": 191,
-    "ss": 1005
+    "vless": 1498,
+    "vmess": 221,
+    "ss": 1032
   },
-  "previously_published": 2657,
+  "previously_published": 2718,
   "minimum_retained_ratio": 0.5
 }
