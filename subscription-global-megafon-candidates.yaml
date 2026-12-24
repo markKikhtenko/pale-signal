@@ -5,9 +5,9 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "US 🇺🇸 | @Raydikalx | 43BD68"
+    name: "US 🇺🇸 | @Raydikalx | 26CDEE"
     type: "vless"
-    server: "185.215.133.7"
+    server: "185.215.133.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -16,28 +16,27 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "PT 🇵🇹 | @Raydikalx | C910F3"
+    name: "US 🇺🇸 | @Raydikalx | D99A5D"
     type: "vless"
-    server: "185.222.203.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
+    server: "185.241.211.36"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    network: "xhttp"
     udp: true
     encryption: "none"
-    flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
+    servername: "us2.relayhub.icu"
     client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+    xhttp-opts:
+      path: "/connect"
+      mode: "packet-up"
   -
-    name: "DE 🇩🇪 | @Raydikalx | 5391C9"
+    name: "德国_122412083 t.me/rjsxrd"
     type: "vless"
     server: "57.129.76.128"
     port: 8443
@@ -49,6 +48,22 @@ proxies:
     tls: true
     servername: "adfstat.yandex.ru"
     client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "DE 🇩🇪 | @Raydikalx | 5153A4"
+    type: "vless"
+    server: "151.242.31.187"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -69,25 +84,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "🇩🇪 德国 | DEU t.me/rjsxrd 2"
+    name: "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 212.17.233.18) | @RaViraNet t.me/rjsxrd"
     type: "vless"
     server: "151.242.31.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  -
-    name: "🇳🇱 荷兰 | NLD t.me/rjsxrd"
-    type: "vless"
-    server: "217.217.212.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -105,12 +104,12 @@ proxy-groups:
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "DE 🇩🇪 | @Raydikalx | 5391C9"
+      - "US 🇺🇸 | @Raydikalx | 26CDEE"
+      - "US 🇺🇸 | @Raydikalx | D99A5D"
+      - "德国_122412083 t.me/rjsxrd"
+      - "DE 🇩🇪 | @Raydikalx | 5153A4"
       - "DE 🇩🇪 | @Raydikalx | 0060D4"
-      - "🇩🇪 德国 | DEU t.me/rjsxrd 2"
-      - "🇳🇱 荷兰 | NLD t.me/rjsxrd"
+      - "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 212.17.233.18) | @RaViraNet t.me/rjsxrd"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -119,12 +118,12 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "DE 🇩🇪 | @Raydikalx | 5391C9"
+      - "US 🇺🇸 | @Raydikalx | 26CDEE"
+      - "US 🇺🇸 | @Raydikalx | D99A5D"
+      - "德国_122412083 t.me/rjsxrd"
+      - "DE 🇩🇪 | @Raydikalx | 5153A4"
       - "DE 🇩🇪 | @Raydikalx | 0060D4"
-      - "🇩🇪 德国 | DEU t.me/rjsxrd 2"
-      - "🇳🇱 荷兰 | NLD t.me/rjsxrd"
+      - "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 212.17.233.18) | @RaViraNet t.me/rjsxrd"
   -
     name: "PROXY"
     type: "select"
