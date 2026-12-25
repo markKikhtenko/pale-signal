@@ -5,24 +5,9 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "DE 🇩🇪 | @Raydikalx | D789E3"
+    name: "US 🇺🇸 | @Raydikalx | EF674E"
     type: "vless"
-    server: "91.238.123.35"
-    port: 443
-    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "8d3887t.nl25.h1clayd.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
-      short-id: "3c32e1d148f1b29c"
-  -
-    name: "PT 🇵🇹 | @Raydikalx | C910F3"
-    type: "vless"
-    server: "185.222.203.16"
+    server: "185.215.132.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -36,9 +21,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "HU 🇭🇺 | @Raydikalx | 0F3AD2"
+    name: "US 🇺🇸 | @Raydikalx | 43BD68"
     type: "vless"
-    server: "87.229.35.16"
+    server: "185.215.133.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -52,7 +37,23 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 9"
+    name: "US 🇺🇸 | @Raydikalx | FD089F"
+    type: "vless"
+    server: "216.152.155.194"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 8"
     type: "vless"
     server: "57.129.76.128"
     port: 8443
@@ -68,7 +69,23 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "DE 🇩🇪 | @Raydikalx | 176AAD"
+    name: "DE 🇩🇪 | @Raydikalx | 9B0A74"
+    type: "vless"
+    server: "151.242.31.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "DE 🇩🇪 | @Raydikalx | FB7DFA"
     type: "vless"
     server: "151.242.31.178"
     port: 52014
@@ -99,34 +116,18 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  -
-    name: "DE 🇩🇪 | @Raydikalx | 0060D4"
-    type: "vless"
-    server: "151.242.31.79"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "DE 🇩🇪 | @Raydikalx | D789E3"
-      - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "HU 🇭🇺 | @Raydikalx | 0F3AD2"
-      - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 9"
-      - "DE 🇩🇪 | @Raydikalx | 176AAD"
+      - "US 🇺🇸 | @Raydikalx | EF674E"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | FD089F"
+      - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 8"
+      - "DE 🇩🇪 | @Raydikalx | 9B0A74"
+      - "DE 🇩🇪 | @Raydikalx | FB7DFA"
       - "DE 🇩🇪 | @Raydikalx | 5153A4"
-      - "DE 🇩🇪 | @Raydikalx | 0060D4"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -135,13 +136,13 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "DE 🇩🇪 | @Raydikalx | D789E3"
-      - "PT 🇵🇹 | @Raydikalx | C910F3"
-      - "HU 🇭🇺 | @Raydikalx | 0F3AD2"
-      - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 9"
-      - "DE 🇩🇪 | @Raydikalx | 176AAD"
+      - "US 🇺🇸 | @Raydikalx | EF674E"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | FD089F"
+      - "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd 8"
+      - "DE 🇩🇪 | @Raydikalx | 9B0A74"
+      - "DE 🇩🇪 | @Raydikalx | FB7DFA"
       - "DE 🇩🇪 | @Raydikalx | 5153A4"
-      - "DE 🇩🇪 | @Raydikalx | 0060D4"
   -
     name: "PROXY"
     type: "select"
