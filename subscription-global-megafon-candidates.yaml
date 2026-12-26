@@ -5,27 +5,9 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "🇩🇪 Germany — #5"
+    name: "US 🇺🇸 | @Raydikalx | 43BD68"
     type: "vless"
-    server: "91.215.43.248"
-    port: 443
-    uuid: "c848f830-00f8-49dd-a287-9f16fe7e0911"
-    network: "ws"
-    udp: true
-    encryption: "none"
-    tls: true
-    servername: "my.kempekl.online"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
-      headers:
-        Host: "my.kempekl.online"
-  -
-    name: "US 🇺🇸 | @Raydikalx | EF674E"
-    type: "vless"
-    server: "185.215.132.16"
+    server: "185.215.133.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -34,14 +16,46 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "US 🇺🇸 | @Raydikalx | 43BD68"
+    name: "US 🇺🇸 | @Raydikalx | 9C2C18"
     type: "vless"
-    server: "185.215.133.7"
+    server: "216.152.155.199"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "ID 🇮🇩 | @Raydikalx | 770C34"
+    type: "vless"
+    server: "87.229.48.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "🌀 CYBERPORTAL | White Keys #1995 t.me/rjsxrd"
+    type: "vless"
+    server: "216.152.155.209"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -87,7 +101,23 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "🌀 CYBERPORTAL | White Keys #2547 t.me/rjsxrd"
+    name: "🇬🇧 United Kingdom (сервер) | 🇬🇧 United Kingdom (выход 172.99.190.54) | @RaViraNet t.me/rjsxrd"
+    type: "vless"
+    server: "172.99.190.54"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 178.208.186.136) | @RaViraNet t.me/rjsxrd"
     type: "vless"
     server: "178.208.186.7"
     port: 52014
@@ -107,12 +137,14 @@ proxy-groups:
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "🇩🇪 Germany — #5"
-      - "US 🇺🇸 | @Raydikalx | EF674E"
       - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | 9C2C18"
+      - "ID 🇮🇩 | @Raydikalx | 770C34"
+      - "🌀 CYBERPORTAL | White Keys #1995 t.me/rjsxrd"
       - "DE 🇩🇪 | @Raydikalx | 132E9B"
       - "NL 🇳🇱 | @Raydikalx | 617199"
-      - "🌀 CYBERPORTAL | White Keys #2547 t.me/rjsxrd"
+      - "🇬🇧 United Kingdom (сервер) | 🇬🇧 United Kingdom (выход 172.99.190.54) | @RaViraNet t.me/rjsxrd"
+      - "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 178.208.186.136) | @RaViraNet t.me/rjsxrd"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -121,12 +153,14 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "🇩🇪 Germany — #5"
-      - "US 🇺🇸 | @Raydikalx | EF674E"
       - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | 9C2C18"
+      - "ID 🇮🇩 | @Raydikalx | 770C34"
+      - "🌀 CYBERPORTAL | White Keys #1995 t.me/rjsxrd"
       - "DE 🇩🇪 | @Raydikalx | 132E9B"
       - "NL 🇳🇱 | @Raydikalx | 617199"
-      - "🌀 CYBERPORTAL | White Keys #2547 t.me/rjsxrd"
+      - "🇬🇧 United Kingdom (сервер) | 🇬🇧 United Kingdom (выход 172.99.190.54) | @RaViraNet t.me/rjsxrd"
+      - "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 178.208.186.136) | @RaViraNet t.me/rjsxrd"
   -
     name: "PROXY"
     type: "select"

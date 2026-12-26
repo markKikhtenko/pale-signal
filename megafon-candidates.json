@@ -1,67 +1,13 @@
 {
-  "updated": "2026-12-26 01:35:05 МСК",
+  "updated": "2026-12-26 15:29:13 МСК",
   "environment": "GitHub Actions or local runner; not MegaFon",
   "candidates": [
     {
       "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
       "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
+      "checked_at": "2026-12-26 15:29:13 МСК",
       "github_https": "PASS",
-      "latency_ms": 563,
-      "proxy": {
-        "name": "🇩🇪 Germany — #5",
-        "type": "vless",
-        "server": "91.215.43.248",
-        "port": 443,
-        "uuid": "c848f830-00f8-49dd-a287-9f16fe7e0911",
-        "network": "ws",
-        "udp": true,
-        "encryption": "none",
-        "tls": true,
-        "servername": "my.kempekl.online",
-        "client-fingerprint": "chrome",
-        "alpn": [
-          "http/1.1"
-        ],
-        "ws-opts": {
-          "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
-          "headers": {
-            "Host": "my.kempekl.online"
-          }
-        }
-      }
-    },
-    {
-      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
-      "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
-      "github_https": "PASS",
-      "latency_ms": 154,
-      "proxy": {
-        "name": "US 🇺🇸 | @Raydikalx | EF674E",
-        "type": "vless",
-        "server": "185.215.132.16",
-        "port": 52014,
-        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-        "network": "tcp",
-        "udp": true,
-        "encryption": "none",
-        "flow": "xtls-rprx-vision",
-        "tls": true,
-        "servername": "cloudflare.com",
-        "client-fingerprint": "firefox",
-        "reality-opts": {
-          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short-id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
-      "source": "hussaroff lte-universal-checked whitelist.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
-      "github_https": "PASS",
-      "latency_ms": 117,
+      "latency_ms": 192,
       "proxy": {
         "name": "US 🇺🇸 | @Raydikalx | 43BD68",
         "type": "vless",
@@ -82,11 +28,86 @@
       }
     },
     {
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-12-26 15:29:13 МСК",
+      "github_https": "PASS",
+      "latency_ms": 97,
+      "proxy": {
+        "name": "US 🇺🇸 | @Raydikalx | 9C2C18",
+        "type": "vless",
+        "server": "216.152.155.199",
+        "port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "cloudflare.com",
+        "client-fingerprint": "random",
+        "reality-opts": {
+          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short-id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-12-26 15:29:13 МСК",
+      "github_https": "PASS",
+      "latency_ms": 882,
+      "proxy": {
+        "name": "ID 🇮🇩 | @Raydikalx | 770C34",
+        "type": "vless",
+        "server": "87.229.48.16",
+        "port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "cloudflare.com",
+        "client-fingerprint": "chrome",
+        "reality-opts": {
+          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short-id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "source_id": "HUSSAROFF_LTE_UNIVERSAL_CHECKED",
+      "source": "hussaroff lte-universal-checked whitelist.txt",
+      "checked_at": "2026-12-26 15:29:13 МСК",
+      "github_https": "PASS",
+      "latency_ms": 96,
+      "proxy": {
+        "name": "🌀 CYBERPORTAL | White Keys #1995 t.me/rjsxrd",
+        "type": "vless",
+        "server": "216.152.155.209",
+        "port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "cloudflare.com",
+        "client-fingerprint": "random",
+        "reality-opts": {
+          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short-id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
+      "checked_at": "2026-12-26 15:29:13 МСК",
       "github_https": "PASS",
-      "latency_ms": 432,
+      "latency_ms": 379,
       "proxy": {
         "name": "DE 🇩🇪 | @Raydikalx | 132E9B",
         "type": "vless",
@@ -109,9 +130,9 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
+      "checked_at": "2026-12-26 15:29:13 МСК",
       "github_https": "PASS",
-      "latency_ms": 425,
+      "latency_ms": 367,
       "proxy": {
         "name": "NL 🇳🇱 | @Raydikalx | 617199",
         "type": "vless",
@@ -134,11 +155,36 @@
     {
       "source_id": "RAVIRANET_PREMIUM",
       "source": "RaViraNet premium.txt",
-      "checked_at": "2026-12-26 01:35:05 МСК",
+      "checked_at": "2026-12-26 15:29:13 МСК",
       "github_https": "PASS",
-      "latency_ms": 458,
+      "latency_ms": 347,
       "proxy": {
-        "name": "🌀 CYBERPORTAL | White Keys #2547 t.me/rjsxrd",
+        "name": "🇬🇧 United Kingdom (сервер) | 🇬🇧 United Kingdom (выход 172.99.190.54) | @RaViraNet t.me/rjsxrd",
+        "type": "vless",
+        "server": "172.99.190.54",
+        "port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "network": "tcp",
+        "udp": true,
+        "encryption": "none",
+        "flow": "xtls-rprx-vision",
+        "tls": true,
+        "servername": "cloudflare.com",
+        "client-fingerprint": "random",
+        "reality-opts": {
+          "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short-id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "source_id": "RAVIRANET_PREMIUM",
+      "source": "RaViraNet premium.txt",
+      "checked_at": "2026-12-26 15:29:13 МСК",
+      "github_https": "PASS",
+      "latency_ms": 389,
+      "proxy": {
+        "name": "🇩🇪 Germany (сервер) | 🇩🇪 Germany (выход 178.208.186.136) | @RaViraNet t.me/rjsxrd",
         "type": "vless",
         "server": "178.208.186.7",
         "port": 52014,
