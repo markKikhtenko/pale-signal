@@ -5,7 +5,7 @@ log-level: "info"
 ipv6: false
 proxies:
   -
-    name: "US 🇺🇸 | @Raydikalx | 43BD68"
+    name: "西班牙_122921096 t.me/rjsxrd"
     type: "vless"
     server: "185.215.133.7"
     port: 52014
@@ -21,9 +21,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "US 🇺🇸 | @Raydikalx | 8E2F25"
+    name: "[OpenRay] 🇺🇸US-148"
     type: "vless"
-    server: "38.99.82.131"
+    server: "216.152.155.89"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -37,57 +37,73 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "美国_1229082719 t.me/rjsxrd"
+    name: "[OpenRay] 🇺🇸US-209"
     type: "vless"
-    server: "185.112.59.226"
+    server: "185.215.133.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "[OpenRay] 🇺🇸US-249"
+    type: "vless"
+    server: "185.215.132.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "[OpenRay] 🇺🇸US-271"
+    type: "vless"
+    server: "185.215.132.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "[OpenRay] 🇺🇸US-864"
+    type: "vless"
+    server: "157.22.192.233"
     port: 443
-    uuid: "6767f87f-47d7-44de-bffd-ca7e44fb6cc8"
+    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.amazon.com"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g"
-      short-id: "d823f610fcf74b22"
-  -
-    name: "US 🇺🇸 | @Raydikalx | AF47AD"
-    type: "vless"
-    server: "38.99.82.190"
-    port: 8443
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "adfstat.yandex.ru"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  -
-    name: "NL 🇳🇱 | @Raydikalx | 194321"
-    type: "vless"
-    server: "217.217.212.61"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
+    servername: "www.wildberries.ru"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
+      short-id: "843f1527bf032568"
   -
-    name: "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 45.159.13.135) | @RaViraNet t.me/rjsxrd"
+    name: "美国_1229211748 t.me/rjsxrd"
     type: "vless"
-    server: "45.159.13.7"
+    server: "62.93.166.132"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -101,7 +117,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "阿联酋_122908072 t.me/rjsxrd"
+    name: "阿联酋_122921072 t.me/rjsxrd"
     type: "vless"
     server: "151.242.31.34"
     port: 52014
@@ -117,9 +133,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "美国_1229082410 t.me/rjsxrd"
+    name: "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 64.204.202.32) | @RaViraNet t.me/rjsxrd"
     type: "vless"
-    server: "178.208.186.7"
+    server: "151.247.88.34"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -128,23 +144,58 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "西班牙_122921097 t.me/rjsxrd"
+    type: "vless"
+    server: "217.217.212.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "[591ms Швеция SE 🇸🇪 @vlesstrojan] [unverified] t.me/rjsxrd"
+    type: "vless"
+    server: "13.61.204.146"
+    port: 443
+    uuid: "63c3eab5-4333-463c-aaff-e2b1dfbadad5"
+    network: "ws"
+    udp: true
+    encryption: "none"
+    tls: true
+    servername: "aws92-a1f3.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
-      - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "US 🇺🇸 | @Raydikalx | 8E2F25"
-      - "美国_1229082719 t.me/rjsxrd"
-      - "US 🇺🇸 | @Raydikalx | AF47AD"
-      - "NL 🇳🇱 | @Raydikalx | 194321"
-      - "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 45.159.13.135) | @RaViraNet t.me/rjsxrd"
-      - "阿联酋_122908072 t.me/rjsxrd"
-      - "美国_1229082410 t.me/rjsxrd"
+      - "西班牙_122921096 t.me/rjsxrd"
+      - "[OpenRay] 🇺🇸US-148"
+      - "[OpenRay] 🇺🇸US-209"
+      - "[OpenRay] 🇺🇸US-249"
+      - "[OpenRay] 🇺🇸US-271"
+      - "[OpenRay] 🇺🇸US-864"
+      - "美国_1229211748 t.me/rjsxrd"
+      - "阿联酋_122921072 t.me/rjsxrd"
+      - "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 64.204.202.32) | @RaViraNet t.me/rjsxrd"
+      - "西班牙_122921097 t.me/rjsxrd"
+      - "[591ms Швеция SE 🇸🇪 @vlesstrojan] [unverified] t.me/rjsxrd"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -153,14 +204,17 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
-      - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "US 🇺🇸 | @Raydikalx | 8E2F25"
-      - "美国_1229082719 t.me/rjsxrd"
-      - "US 🇺🇸 | @Raydikalx | AF47AD"
-      - "NL 🇳🇱 | @Raydikalx | 194321"
-      - "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 45.159.13.135) | @RaViraNet t.me/rjsxrd"
-      - "阿联酋_122908072 t.me/rjsxrd"
-      - "美国_1229082410 t.me/rjsxrd"
+      - "西班牙_122921096 t.me/rjsxrd"
+      - "[OpenRay] 🇺🇸US-148"
+      - "[OpenRay] 🇺🇸US-209"
+      - "[OpenRay] 🇺🇸US-249"
+      - "[OpenRay] 🇺🇸US-271"
+      - "[OpenRay] 🇺🇸US-864"
+      - "美国_1229211748 t.me/rjsxrd"
+      - "阿联酋_122921072 t.me/rjsxrd"
+      - "🇸🇪 Sweden (сервер) | 🇸🇪 Sweden (выход 64.204.202.32) | @RaViraNet t.me/rjsxrd"
+      - "西班牙_122921097 t.me/rjsxrd"
+      - "[591ms Швеция SE 🇸🇪 @vlesstrojan] [unverified] t.me/rjsxrd"
   -
     name: "PROXY"
     type: "select"
