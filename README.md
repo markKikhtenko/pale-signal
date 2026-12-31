@@ -2,11 +2,11 @@
 
 [![Regenerate subscription](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml/badge.svg)](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml)
 [![Updated 09:00 and 21:00 MSK](https://img.shields.io/badge/update-09%3A00%20%2F%2021%3A00%20MSK-blue)](https://github.com/markKikhtenko/pale-signal/actions/workflows/update-subscription.yml)
-[![Servers](https://img.shields.io/badge/servers-8939-brightgreen)](https://markkikhtenko.github.io/pale-signal/subscription.yaml)
+[![Servers](https://img.shields.io/badge/servers-9086-brightgreen)](https://markkikhtenko.github.io/pale-signal/subscription.yaml)
 
 Готовые автоматически обновляемые подписки для Mihomo, OpenClash и Happ/Happ Plus.
 
-**Последнее обновление:** `2026-12-30 02:06:57 МСК`
+**Последнее обновление:** `2026-12-31 02:53:59 МСК`
 
 ## Подписки
 
@@ -36,17 +36,17 @@
 
 | Показатель | Значение |
 |------------|----------|
-| Всего серверов | `8939` |
-| Россия | `1516` |
-| Global | `7435` |
-| Global 5K | `2231` |
+| Всего серверов | `9086` |
+| Россия | `1608` |
+| Global | `7489` |
+| Global 5K | `2244` |
 | LAN 5K | `5000` |
-| LAN Global | `6262` |
-| LAN Global Fast Check | `6262` |
+| LAN Global | `6315` |
+| LAN Global Fast Check | `6315` |
 | LAN Experimental | `3206` |
-| BS Safe (MANUAL / AUTO) | `1906 / 50` |
-| Happ Mobile | `71` |
-| Zapret | `2840` |
+| BS Safe (MANUAL / AUTO) | `1957 / 50` |
+| Happ Mobile | `70` |
+| Zapret | `2803` |
 
 <!-- LAN-EXPERIMENTAL:START -->
 ## Тестовые подписки
