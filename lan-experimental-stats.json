@@ -369,8 +369,8 @@
       },
       "status": "ok",
       "error": "",
-      "last_successful_update": "2026-12-28 01:03:44 МСК",
-      "last_updated": "2026-12-28 01:03:44 МСК",
+      "last_successful_update": "2027-01-02 02:26:21 МСК",
+      "last_updated": "2027-01-02 02:26:21 МСК",
       "discarded": 19
     },
     "SAKAZXC1400_FREE_VPN_SUB": {
@@ -405,82 +405,83 @@
       "discarded": 0
     },
     "LEARNLI_FREE_NODES": {
-      "received": 344,
-      "valid_format": 239,
+      "received": 269,
+      "valid_format": 135,
       "wireveil_audited": 20,
       "wireveil_found": 0,
       "wireveil_good": 0,
       "wireveil_partial": 0,
       "wireveil_protocol_excluded": 0,
-      "wireveil_unmatched": 344,
-      "unsupported_protocols": 103,
+      "wireveil_unmatched": 269,
+      "unsupported_protocols": 134,
       "unsupported_by_protocol": {
-        "vmess": 103
+        "vmess": 132,
+        "anytls": 2
       },
-      "invalid": 2,
-      "filtered": 2,
-      "duplicates": 10,
-      "lan_global_overlap": 18,
+      "invalid": 0,
+      "filtered": 1,
+      "duplicates": 8,
+      "lan_global_overlap": 51,
       "limited": 0,
-      "added": 209,
+      "added": 75,
       "protocols": {
-        "vless": 23,
-        "trojan": 25,
-        "ss": 161
+        "vless": 31,
+        "trojan": 31,
+        "ss": 13
       },
       "exclusion_reasons": {
-        "unsupported:vmess": 103,
-        "invalid:unsupported_parameter:xudp": 2,
-        "filtered:non_public": 2,
-        "duplicate:experimental": 10,
-        "overlap:lan_global": 18
+        "unsupported:vmess": 132,
+        "unsupported:anytls": 2,
+        "filtered:ru": 1,
+        "duplicate:experimental": 8,
+        "overlap:lan_global": 51
       },
       "status": "ok",
       "error": "",
-      "last_successful_update": "2026-12-28 01:03:44 МСК",
-      "last_updated": "2026-12-28 01:03:44 МСК",
-      "discarded": 135
+      "last_successful_update": "2027-01-02 02:26:21 МСК",
+      "last_updated": "2027-01-02 02:26:21 МСК",
+      "discarded": 194
     },
     "BILY1258_BEIMI": {
-      "received": 2088,
-      "valid_format": 1909,
+      "received": 2514,
+      "valid_format": 2366,
       "wireveil_audited": 5,
       "wireveil_found": 1,
       "wireveil_good": 1,
       "wireveil_partial": 0,
       "wireveil_protocol_excluded": 1,
-      "wireveil_unmatched": 2087,
-      "unsupported_protocols": 124,
+      "wireveil_unmatched": 2513,
+      "unsupported_protocols": 79,
       "unsupported_by_protocol": {
-        "vmess": 74,
-        "hysteria2": 50
+        "hysteria2": 43,
+        "vmess": 36
       },
-      "invalid": 55,
-      "filtered": 19,
-      "duplicates": 123,
-      "lan_global_overlap": 347,
+      "invalid": 69,
+      "filtered": 24,
+      "duplicates": 58,
+      "lan_global_overlap": 403,
       "limited": 0,
-      "added": 1420,
+      "added": 1881,
       "protocols": {
-        "vless": 620,
-        "ss": 747,
-        "trojan": 53
+        "vless": 892,
+        "ss": 919,
+        "trojan": 70
       },
       "exclusion_reasons": {
-        "unsupported:vmess": 74,
-        "unsupported:hysteria2": 50,
-        "invalid:network": 52,
+        "invalid:network": 66,
+        "unsupported:hysteria2": 43,
         "invalid:uuid": 3,
-        "filtered:non_public": 16,
-        "filtered:ru": 3,
-        "duplicate:experimental": 123,
-        "overlap:lan_global": 347
+        "unsupported:vmess": 36,
+        "filtered:non_public": 19,
+        "filtered:ru": 5,
+        "duplicate:experimental": 58,
+        "overlap:lan_global": 403
       },
       "status": "ok",
       "error": "",
-      "last_successful_update": "2026-12-28 01:03:44 МСК",
-      "last_updated": "2026-12-28 01:03:44 МСК",
-      "discarded": 668
+      "last_successful_update": "2027-01-02 02:26:21 МСК",
+      "last_updated": "2027-01-02 02:26:21 МСК",
+      "discarded": 633
     },
     "DELTA_KRONECKER_V2RAY_CONFIG": {
       "received": 0,
@@ -495,23 +496,24 @@
       "unsupported_by_protocol": {},
       "invalid": 0,
       "filtered": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "lan_global_overlap": 0,
       "limited": 0,
-      "added": 256,
+      "added": 255,
       "protocols": {
-        "trojan": 192,
+        "trojan": 191,
         "vless": 11,
         "ss": 53
       },
       "exclusion_reasons": {
-        "source:unavailable": 1
+        "source:unavailable": 1,
+        "duplicate:experimental": 1
       },
       "status": "fallback",
       "error": "HTTP Error 404: Not Found",
       "last_successful_update": "2026-11-20 18:02:16 МСК",
       "last_updated": "2026-11-20 18:02:16 МСК",
-      "discarded": 0
+      "discarded": 1
     },
     "HEZHANLEIOK_FREESUB": {
       "received": 594,
@@ -529,12 +531,12 @@
       },
       "invalid": 0,
       "filtered": 46,
-      "duplicates": 85,
-      "lan_global_overlap": 110,
+      "duplicates": 88,
+      "lan_global_overlap": 109,
       "limited": 0,
-      "added": 267,
+      "added": 265,
       "protocols": {
-        "ss": 106,
+        "ss": 104,
         "vless": 122,
         "trojan": 39
       },
@@ -543,32 +545,33 @@
         "unsupported:vmess": 34,
         "filtered:non_public": 41,
         "filtered:ru": 5,
-        "duplicate:experimental": 85,
-        "overlap:lan_global": 110
+        "duplicate:experimental": 88,
+        "overlap:lan_global": 109
       },
       "status": "ok",
       "error": "",
-      "last_successful_update": "2026-12-28 01:03:44 МСК",
-      "last_updated": "2026-12-28 01:03:44 МСК",
-      "discarded": 327
+      "last_successful_update": "2027-01-02 02:26:21 МСК",
+      "last_updated": "2027-01-02 02:26:21 МСК",
+      "discarded": 329
     }
   },
-  "total": 3206,
-  "auto": 3206,
-  "lan_global_overlap": 479,
-  "duplicates": 227,
-  "unsupported_protocols": 319,
+  "total": 3530,
+  "auto": 3530,
+  "lan_global_overlap": 567,
+  "duplicates": 164,
+  "unsupported_protocols": 305,
   "unsupported_by_protocol": {
-    "hysteria2": 104,
-    "vmess": 214,
-    "http": 1
+    "hysteria2": 97,
+    "vmess": 205,
+    "http": 1,
+    "anytls": 2
   },
-  "invalid": 57,
+  "invalid": 69,
   "limited": 0,
   "protocols": {
-    "vless": 1558,
-    "trojan": 388,
-    "ss": 1260
+    "vless": 1838,
+    "trojan": 410,
+    "ss": 1282
   },
   "available_sources": 16,
   "fallback_sources": 2,
@@ -587,6 +590,6 @@
     "found_partial": 0,
     "matched_protocol_excluded": 2
   },
-  "updated": "2026-12-28 01:03:44 МСК",
+  "updated": "2027-01-02 02:26:21 МСК",
   "schema_version": 2
 }

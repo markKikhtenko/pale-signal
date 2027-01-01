@@ -21,28 +21,113 @@ proxies:
       public-key: "vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg"
       short-id: "f4f407b71158930d"
   -
-    name: "AetrisVPN White list ┃ ✅ SNI: apple.com ┃ 🇩🇪 Германия t.me/rjsxrd"
+    name: "US 🇺🇸 | @Raydikalx | 43BD68"
     type: "vless"
-    server: "194.164.31.175"
-    port: 443
-    uuid: "3c82bbe9-ad4c-4c13-a0d7-da693881b02f"
+    server: "185.215.133.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "apple.com"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "US 🇺🇸 | @Raydikalx | E1CEDF"
+    type: "vless"
+    server: "79.141.172.225"
+    port: 443
+    uuid: "df8e499f-c469-4b96-b230-6d205b6281b7"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E"
-      short-id: "a8f46df4"
+      public-key: "-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ"
+      short-id: "6520e95e18259743"
+  -
+    name: "CA 🇨🇦 | @Raydikalx | 2E62E9"
+    type: "vless"
+    server: "79.141.167.137"
+    port: 443
+    uuid: "f04d31ee-b6f8-41e3-9465-d91d5713f68d"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg"
+      short-id: "52b943d92ae0740f"
+  -
+    name: "[OpenRay] 🇺🇸US-990"
+    type: "vless"
+    server: "157.22.192.233"
+    port: 443
+    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.wildberries.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
+      short-id: "843f1527bf032568"
+  -
+    name: "FR 🇫🇷 | @Raydikalx | 380B82"
+    type: "vless"
+    server: "46.105.222.157"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  -
+    name: "🇫🇷 France (сервер) | 🇫🇷 France (выход 2001:41d0:203:d9b9::) | @RaViraNet t.me/rjsxrd"
+    type: "vless"
+    server: "57.128.117.185"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   -
     name: "AUTO"
     type: "url-test"
     proxies:
       - "GR 🇬🇷 | @Raydikalx | ED3A3E"
-      - "AetrisVPN White list ┃ ✅ SNI: apple.com ┃ 🇩🇪 Германия t.me/rjsxrd"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | E1CEDF"
+      - "CA 🇨🇦 | @Raydikalx | 2E62E9"
+      - "[OpenRay] 🇺🇸US-990"
+      - "FR 🇫🇷 | @Raydikalx | 380B82"
+      - "🇫🇷 France (сервер) | 🇫🇷 France (выход 2001:41d0:203:d9b9::) | @RaViraNet t.me/rjsxrd"
     url: "https://cp.cloudflare.com/generate_204"
     interval: 900
     tolerance: 100
@@ -52,7 +137,12 @@ proxy-groups:
     type: "select"
     proxies:
       - "GR 🇬🇷 | @Raydikalx | ED3A3E"
-      - "AetrisVPN White list ┃ ✅ SNI: apple.com ┃ 🇩🇪 Германия t.me/rjsxrd"
+      - "US 🇺🇸 | @Raydikalx | 43BD68"
+      - "US 🇺🇸 | @Raydikalx | E1CEDF"
+      - "CA 🇨🇦 | @Raydikalx | 2E62E9"
+      - "[OpenRay] 🇺🇸US-990"
+      - "FR 🇫🇷 | @Raydikalx | 380B82"
+      - "🇫🇷 France (сервер) | 🇫🇷 France (выход 2001:41d0:203:d9b9::) | @RaViraNet t.me/rjsxrd"
   -
     name: "PROXY"
     type: "select"
