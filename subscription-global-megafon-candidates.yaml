@@ -5,6 +5,22 @@ log-level: "info"
 ipv6: false
 proxies:
   -
+    name: "GB 🇬🇧 | @Raydikalx | 143089"
+    type: "vless"
+    server: "194.164.31.175"
+    port: 443
+    uuid: "3c82bbe9-ad4c-4c13-a0d7-da693881b02f"
+    network: "tcp"
+    udp: true
+    encryption: "none"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E"
+      short-id: "a8f46df4"
+  -
     name: "GR 🇬🇷 | @Raydikalx | ED3A3E"
     type: "vless"
     server: "217.12.194.217"
@@ -37,53 +53,37 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "US 🇺🇸 | @Raydikalx | E1CEDF"
+    name: "ID 🇮🇩 | @Raydikalx | 770C34"
     type: "vless"
-    server: "79.141.172.225"
-    port: 443
-    uuid: "df8e499f-c469-4b96-b230-6d205b6281b7"
+    server: "87.229.48.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ"
-      short-id: "6520e95e18259743"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   -
-    name: "CA 🇨🇦 | @Raydikalx | 2E62E9"
+    name: "NL 🇳🇱 | @Raydikalx | AA91F4"
     type: "vless"
-    server: "79.141.167.137"
+    server: "185.112.59.226"
     port: 443
-    uuid: "f04d31ee-b6f8-41e3-9465-d91d5713f68d"
+    uuid: "6767f87f-47d7-44de-bffd-ca7e44fb6cc8"
     network: "tcp"
     udp: true
     encryption: "none"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
+    servername: "www.amazon.com"
+    client-fingerprint: "safari"
     reality-opts:
-      public-key: "IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg"
-      short-id: "52b943d92ae0740f"
-  -
-    name: "[OpenRay] 🇺🇸US-990"
-    type: "vless"
-    server: "157.22.192.233"
-    port: 443
-    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
-    network: "tcp"
-    udp: true
-    encryption: "none"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.wildberries.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
-      short-id: "843f1527bf032568"
+      public-key: "BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g"
+      short-id: "d823f610fcf74b22"
   -
     name: "FR 🇫🇷 | @Raydikalx | 380B82"
     type: "vless"
@@ -121,11 +121,11 @@ proxy-groups:
     name: "AUTO"
     type: "url-test"
     proxies:
+      - "GB 🇬🇧 | @Raydikalx | 143089"
       - "GR 🇬🇷 | @Raydikalx | ED3A3E"
       - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "US 🇺🇸 | @Raydikalx | E1CEDF"
-      - "CA 🇨🇦 | @Raydikalx | 2E62E9"
-      - "[OpenRay] 🇺🇸US-990"
+      - "ID 🇮🇩 | @Raydikalx | 770C34"
+      - "NL 🇳🇱 | @Raydikalx | AA91F4"
       - "FR 🇫🇷 | @Raydikalx | 380B82"
       - "🇫🇷 France (сервер) | 🇫🇷 France (выход 2001:41d0:203:d9b9::) | @RaViraNet t.me/rjsxrd"
     url: "https://cp.cloudflare.com/generate_204"
@@ -136,11 +136,11 @@ proxy-groups:
     name: "MANUAL"
     type: "select"
     proxies:
+      - "GB 🇬🇧 | @Raydikalx | 143089"
       - "GR 🇬🇷 | @Raydikalx | ED3A3E"
       - "US 🇺🇸 | @Raydikalx | 43BD68"
-      - "US 🇺🇸 | @Raydikalx | E1CEDF"
-      - "CA 🇨🇦 | @Raydikalx | 2E62E9"
-      - "[OpenRay] 🇺🇸US-990"
+      - "ID 🇮🇩 | @Raydikalx | 770C34"
+      - "NL 🇳🇱 | @Raydikalx | AA91F4"
       - "FR 🇫🇷 | @Raydikalx | 380B82"
       - "🇫🇷 France (сервер) | 🇫🇷 France (выход 2001:41d0:203:d9b9::) | @RaViraNet t.me/rjsxrd"
   -
